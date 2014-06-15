@@ -4,13 +4,9 @@ SixTrackLib contains parametric maps that track particle coordinates. All data r
 | name | type | Description|
 | ----- |-----| ------
 | seqi | int array | Sequence integer data|
-| seqf | double array | Sequence integer data|
-| coordi | int array | Sequence integer data|
-| coordf | double array | Sequence integer data|
-
-
-
-
+| seqf | double array | Sequence floating point data|
+| coordi | int array | Coordinate integer data|
+| coordf | double array | Coordinate floating point data|
 
 ## Sequence Data
 The parameters of the all maps, organized as elements of different types, are stored in two monodimensional arrays: `seqf` stores all the floating point parameters and `seqi` serves as a index to obtain the data associated to an element and the integer parameters. An element is indentifiend by the index `elemid` in `seqi` from where the element data starts.
