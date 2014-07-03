@@ -6,22 +6,33 @@ For coord Array:
 | x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
 | y-vertical position  [mm]  |   xv(2,j)         | y=coord[1]       |
 | x'-horizontal direction [1e-3]  |  yv(1,j)     | xp= coord[2]     |
+| y'-vertical direction [1e-3]  |   yv(2,j)     |  yp = coord[3]     |
+|p / p(j)    |    oidpsv(j)       |RatioPtoPj	=coord[4]       |
+| Path length difference [mm] |  sigmv(j)   |  PathLengthDiff = coord[5]     |
+| Total energy [MeV]  |   ejv(j)      | EnergyOfParticle = coord[6]     |
+| Momentum [MeV/c]   | ejfv(j)     | MomentumOfParticle  = coord[7]     |
+| Delta(p) / p  |   dpsv(j)      |  RatioDeltaPtoPj    = coord[8]     |
+|1000*(Delta(p)/p)/(1+Delta(p)/p) |  dpsv1(j)      | RatioDeltaPtoPj1  = coord[9]     |
+| 1+Delta(p)/p   |   dpd(j)          | OnePlusRatioDeltaPtoP =coord[10]       |
+|sqrt(1+Delta(p)/p )  |   dpsq(j)          | SqrtOnePlusRatioDeltaPtoP	=coord[11]       |
+| Beta / Beta(j) | rvv(j)         |  RatioBetaToBetaj	=coord[12]       |
+| x-horizontal position [mm] |  xv(1,j)          | MomentumOfParticle0 =coord[13]       |
+| x-horizontal position [mm] |  xv(1,j)          | crxbj = coord[14]    |
+| x-horizontal position [mm] |  xv(1,j)          | crzbj = coord[15]     |
+| x-horizontal position [mm] |  xv(1,j)          | cbxbj = coord[16]    |
+| x-horizontal position [mm] |  xv(1,j)          | cbzbj = coord[17]    |
+| x-horizontal position [mm] |  xv(1,j)          |  xbbj = coord[18]   |
+| x-horizontal position [mm] |  xv(1,j)          |zbbj = coord[19]      |           
+| x-horizontal position [mm] |  xv(1,j)          |crkvebj = coord[22]  |
+| x-horizontal position [mm] |  xv(1,j)          |cikvebj = coord[23]    |
+| x-horizontal position [mm] |  xv(1,j)          | rkb(j) = coord[24]     |
+| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
+| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
+| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
+| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
+| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
+| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
 
-
-
-           
-y'-vertical direction          ----------------        yv(2,j)        ----------------      yp                     <br>
-Path length difference [mm]    ----------------        sigmv(j)       ----------------    PathLengthDiff            <br>
-Total energy [MeV]             ----------------        ejv(j)         ----------------    EnergyOfParticle            <br>
-Momentum [MeV/c]               ----------------        ejfv(j)        ----------------    MomentumOfParticle            <br>
-Delta(p) / p                   ----------------        dpsv(j)        ----------------    RatioDeltaPtoPj              <br>
-1000*(Delta(p)/p)/(1+Delta(p)/p)----------------       dpsv1(j)       ----------------    RatioDeltaPtoPj1                   <br>
-1+Delta(p)/p                   ----------------        dpd(j)         ----------------    OnePlusRatioDeltaPtoP               <br>
-sqrt(1+Delta(p)/p )            ----------------        dpsq(j)        ----------------    SqrtOnePlusRatioDeltaPtoP			<br>
-p / p(j)                       ----------------        oidpsv(j)      ----------------    RatioPtoPj				<br>
-Beta / Beta(j)                 ----------------        rvv(j)         ----------------    RatioBetaToBetaj			<br>
-			<br>
-<br>
 For argf Array:										<br>
 												<br>
 Description                    ----------------        SixTrack       ----------------    SixTrackLib				<br>
