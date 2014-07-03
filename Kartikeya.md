@@ -33,59 +33,55 @@ For coord Array:
 | Modified value of Sigma for Hirata BeamBeam |  thin6d(5,j)        | ModifiedSigma = coord[29] |
 |Modified value of Delta for Hirata BeamBeam |  thin6d(6,j)        | ModifiedDelta = coord[30] |
 
-For argf Array:										<br>
-												<br>
-Description                    ----------------        SixTrack       ----------------    SixTrackLib				<br>
---------------------------------------------------------------------------			<br>
-BLOC : physical length [m]     ----------------      strack(i)        ----------------   PhysicalLengthOfBlock			<br>
-strack(i)*tiltc(i)             ----------------      strackc(i)       ----------------   LengthElementTiltCos		<br>
-strack(i)*tilts(i)             ----------------      stracks(i)       ----------------   LengthElementTiltSin		<br>
-cos(extalign(i,3)*c1m3)        ----------------      tiltc(i)         ----------------   TiltComponentCos			<br>
-sin(extalign(i,3)*c1m3)        ----------------      tilts(i)         ----------------   TiltComponentSin		<br>
-displacement of current entry  ----------------     								<br>
- in the horizontal direction   ----------------      xsiv(1,i)        ----------------   CurrentEntryDisplacementX		<br>
-displacement of current entry  ----------------     								<br>
- in the vertical  direction    ----------------      zsiv(1,i)        ----------------   CurrentEntryDisplacementY			<br>
-Frequency Of Crab Cavity       ----------------      crabfreq         ----------------    FrequencyCrabCavity		<br>
-Amplitude crab cavity order2   ----------------      crabamp2         ----------------    AmplitudeCrabCavity2			<br>
- Phase of crab Cavity order2   ----------------      crabph2(ix)      ----------------    PhaseCrabCavity4			<br>
-First Additional Datum         ----------------        ed(ix)         ----------------     FirstAdditionalDatum			<br>
-Second Additional Datum        ----------------        ek(ix)         ----------------     SecondAdditionalDatum			<br>
-1.0^3                          ----------------      c1e3             ----------------    OnePoweredTo3			<br>
-1.0^-3                         ----------------      c1m3             ----------------    OnePoweredToMinus3				<br>
-Speed Of Light                 ----------------     clight            ----------------   SpeedOfLight			<br>
-total energy of the reference  ----------------		<br>
- particle [MeV]                ----------------      e0               ----------------   EnergyOfReferenceParticle			<br>
-momentum of the reference 									<br>	
-particle [MeV/c]               ----------------      e0f              ----------------   MomentumOfReferenceParticle		<br>	
-rest mass of the tracked       									<br>
-particles [MeV/c^2]            ----------------      pma              ----------------  RestMassOfParticle		<br>
-1.0^-38                        ----------------      pieni            ----------------   OnePoweredToMinus38		<br>
-Path Length Offset             ----------------     sigmoff(i)        ----------------   PathLengthOff		<br>
-second datum in element 								<br>
-declaration, interpreted as type----------------    kz(ix)            ----------------   ElementType			<br>
-frequency' of the cavity       ----------------    hsyc(ix)           ----------------   FrequencyOfCavity			<br>
-lag phase of the cavity        ----------------     phasc(ix)         ----------------   LagPhaseOfCavity			<br>
-voltage of each cavity         ----------------     hsy(1)            ----------------   VoltageOfCavity			<br>
-RF frequency of the cavity     ----------------     hsy(3)            ----------------   RFFrequencyOfCavity			<br>
-horizontal bending kick [rad]									<br>
- of a multipole block          ----------------    dki(ix,1)          ----------------   HorizontalBendingKick			<br>
-Switch to turn on linear 									<br>
-coupling (0: off, 1: on)       ----------------    ibbc               ----------------    SwitchToLinearCoupling		<br>
-Closed Orbit X coordinate      ----------------  clobeam(1,imbb(i))   ----------------    ClosedOrbitBeamX			<br>
-Closed Orbit Y coordinate      ----------------  clobeam(2,imbb(i))   ----------------    ClosedOrbitBeamY			<br>
-Closed Orbit Sigma coordinate  ----------------  clobeam(3,imbb(i))   ----------------    ClosedOrbitBeamSigma			<br>
-Closed Orbit Px coordinate     ----------------  clobeam(4,imbb(i))   ----------------    ClosedOrbitBeamPx		<br>
-Closed Orbit Py coordinate     ----------------  clobeam(5,imbb(i))   ----------------    ClosedOrbitBeamPy				<br>
-Closed Orbit Delta coordinate  ----------------  clobeam(6,imbb(i))   ----------------    ClosedOrbitBeamDelta		<br>
-Square Of SigmaN for X         ----------------  sigman2(1,imbb(i))   ----------------    SquareOfSigmaNX			<br>
-Square Of SigmaN for Y         ----------------  sigman2(2,imbb(i))   ----------------    SquareOfSigmaNY			<br>
-Beam Offset X                  ----------------   beamoff(1,imbb(i))  ----------------     BeamOffsetX		<br>
-Beam Offset Y                  ----------------   beamoff(2,imbb(i))  ----------------     BeamOffsetY		<br>
-Beam Offset Sigma              ----------------   beamoff(3,imbb(i))  ----------------     BeamOffsetSigma			<br>
-Beam Offset Px                 ----------------   beamoff(4,imbb(i))  ----------------     BeamOffsetPx		<br>
-Beam Offset Py                 ----------------   beamoff(5,imbb(i))  ----------------     BeamOffsetPy			<br>
-Beam Offset Delta              ----------------   beamoff(6,imbb(i))  ----------------     BeamOffsetDelta		<br>
-No Description available in Doc----------------   bbcu(imbb(i),11)    ----------------     bbcu11			<br>
-No Description available in Doc----------------   bbcu(imbb(i),12)    ----------------     bbcu12			<br>
+For argf Array:									
+
+| Description                |        SixTrack   |    SixTrackLib |
+|----------------------------|-------------------|----------------|
+| BLOC : physical length [m]  |  strack(i)          |  PhysicalLengthOfBlock    |	
+| strack(i)*tiltc(i)   |   strackc(i)          | LengthElementTiltCos	     |	
+| strack(i)*tilts(i)    |   stracks(i)        | LengthElementTiltSin	     |	
+| cos(extalign(i,3)*c1m3)  |   tiltc(i)          | TiltComponentCos	      |	
+| sin(extalign(i,3)*c1m3)    |   tilts(i)             |  TiltComponentSin     |	
+| displacement of current entry in the horizontal direction |   xsiv(1,i) | CurrentEntryDisplacementX |	
+| displacement of current entry in the vertical  direction |  zsiv(1,i)|CurrentEntryDisplacementY |
+| Frequency Of Crab Cavity |  crabfreq    | FrequencyCrabCavity       |	
+| Amplitude crab cavity order2  |  crabamp2           | AmplitudeCrabCavity2 |	
+|  Phase of crab Cavity order2 |  crabph2(ix)        | PhaseCrabCavity2  |	
+| First Additional Datum  |  ed(ix)        | FirstAdditionalDatum      |	
+| Second Additional Datum  |  ek(ix)      |  SecondAdditionalDatum   |	
+| total energy of the reference particle [MeV] |   e0          | EnergyOfReferenceParticle   |
+| momentum of the reference particle [MeV/c]  |   e0f          | MomentumOfReferenceParticle   |
+| rest mass of the tracked particles [MeV/c^2]  |   pma     | RestMassOfParticle |
+| Path Length Offset  |   sigmoff(i)       |  PathLengthOff     |
+| second datum in element declaration, interpreted as type |  xv(1,j)          | x=coord[0]       |
+| x-horizontal position [mm] |   kz(ix)          |  ElementType   |
+| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
+| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
+| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
+| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
+| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
+| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
+| frequency' of the cavity     |    hsyc(ix)   |   FrequencyOfCavity |
+| lag phase of the cavity|     phasc(ix) |   LagPhaseOfCavity	|
+| voltage of each cavity |     hsy(1)    |   VoltageOfCavity	|
+| RF frequency of the cavity   |     hsy(3)    |   RFFrequencyOfCavity	|
+| horizontal bending kick [rad] of a multipole block  |    dki(ix,1)  | HorizontalBendingKick		|
+| Switch to turn on linear coupling (0: off, 1: on)     |    ibbc | SwitchToLinearCoupling	|
+| Closed Orbit X coordinate    |  clobeam(1,imbb(i)) |    ClosedOrbitBeamX		|
+| Closed Orbit Y coordinate    |  clobeam(2,imbb(i)) |    ClosedOrbitBeamY		|
+| Closed Orbit Sigma coordinate|  clobeam(3,imbb(i)) |    ClosedOrbitBeamSigma		|
+| Closed Orbit Px coordinate   |  clobeam(4,imbb(i)) |    ClosedOrbitBeamPx	|
+| Closed Orbit Py coordinate   |  clobeam(5,imbb(i)) |    ClosedOrbitBeamPy			|
+| Closed Orbit Delta coordinate|  clobeam(6,imbb(i)) |    ClosedOrbitBeamDelta	|
+| Square Of SigmaN for X |  sigman2(1,imbb(i)) |    SquareOfSigmaNX		|
+| Square Of SigmaN for Y |  sigman2(2,imbb(i)) |    SquareOfSigmaNY		|
+| Beam Offset X    |   beamoff(1,imbb(i))|     BeamOffsetX	|
+| Beam Offset Y    |   beamoff(2,imbb(i))|     BeamOffsetY	|
+| Beam Offset Sigma|   beamoff(3,imbb(i))|     BeamOffsetSigma		|
+| Beam Offset Px   |   beamoff(4,imbb(i))|     BeamOffsetPx	|
+| Beam Offset Py   |   beamoff(5,imbb(i))|     BeamOffsetPy		|
+| Beam Offset Delta|   beamoff(6,imbb(i))|     BeamOffsetDelta	|
+|  --     |   bbcu(imbb(i),11)  |     bbcu11		|
+|  --   |   bbcu(imbb(i),12)  |     bbcu12		|
+		
 		
