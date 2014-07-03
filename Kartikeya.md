@@ -16,22 +16,22 @@ For coord Array:
 | 1+Delta(p)/p   |   dpd(j)          | OnePlusRatioDeltaPtoP =coord[10]       |
 |sqrt(1+Delta(p)/p )  |   dpsq(j)          | SqrtOnePlusRatioDeltaPtoP	=coord[11]       |
 | Beta / Beta(j) | rvv(j)         |  RatioBetaToBetaj	=coord[12]       |
-| x-horizontal position [mm] |  xv(1,j)          | MomentumOfParticle0 =coord[13]       |
-| x-horizontal position [mm] |  xv(1,j)          | crxbj = coord[14]    |
-| x-horizontal position [mm] |  xv(1,j)          | crzbj = coord[15]     |
-| x-horizontal position [mm] |  xv(1,j)          | cbxbj = coord[16]    |
-| x-horizontal position [mm] |  xv(1,j)          | cbzbj = coord[17]    |
-| x-horizontal position [mm] |  xv(1,j)          |  xbbj = coord[18]   |
-| x-horizontal position [mm] |  xv(1,j)          |zbbj = coord[19]      |           
-| x-horizontal position [mm] |  xv(1,j)          |crkvebj = coord[22]  |
-| x-horizontal position [mm] |  xv(1,j)          |cikvebj = coord[23]    |
-| x-horizontal position [mm] |  xv(1,j)          | rkb(j) = coord[24]     |
-| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
-| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
-| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
-| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
-| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
-| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
+| -- | ejfv0(j)        | MomentumOfParticle0 =coord[13]       |
+| -- |  crxb(j)        | crxbj = coord[14]    |
+| --  |  crzb(j)          | crzbj = coord[15]     |
+| -- |  cbxb(j)         | cbxbj = coord[16]    |
+| -- |  cbzb(j)         | cbzbj = coord[17]    |
+| -- |   xbb(j)         |  xbbj = coord[18]   |
+| --  | zbb(j)      |zbbj = coord[19]      |           
+| --  |  crkveb(j)         |crkvebj = coord[22]  |
+| -- |  cikveb(j)         |cikvebj = coord[23]    |
+| -- |  rkb(j)       | rkb(j) = coord[24]     |
+| Modified value of x for Hirata BeamBeam |  thin6d(1,j)          | ModifiedX = coord[25] |
+| Modified value of x' for Hirata BeamBeam  |  thin6d(2,j)          | ModifiedXp = coord[26]   |
+| Modified value of y for Hirata BeamBeam  |  thin6d(3,j)        | ModifiedY = coord[27] |
+| Modified value of y' for Hirata BeamBeam  |  thin6d(4,j)           |  ModifiedYp = coord[28]  |
+| Modified value of Sigma for Hirata BeamBeam |  thin6d(5,j)        | ModifiedSigma = coord[29] |
+|Modified value of Delta for Hirata BeamBeam |  thin6d(6,j)        | ModifiedDelta = coord[30] |
 
 For argf Array:										<br>
 												<br>
