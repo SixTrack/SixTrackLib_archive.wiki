@@ -1,10 +1,15 @@
-For coord Array:            <br>
-<br>
-Description                    ----------------        SixTrack       ----------------    SixTrackLib            <br>
---------------------------------------------------------------------------           <br>
-x-horizontal position [mm]     ----------------        xv(1,j)        ----------------      x                <br>
-y-vertical position  [mm]      ----------------        xv(2,j)        ----------------      y                    <br>
-x'-horizontal direction        ----------------        yv(1,j)        ----------------      xp                    <br>
+For coord Array:
+
+
+| Description                |        SixTrack   |    SixTrackLib |
+|----------------------------|-------------------|----------------|
+| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
+| y-vertical position  [mm]  |   xv(2,j)         | y=coord[1]       |
+| x'-horizontal direction [1e-3]  |  yv(1,j)     | xp= coord[2]     |
+
+
+
+             <br>
 y'-vertical direction          ----------------        yv(2,j)        ----------------      yp                     <br>
 Path length difference [mm]    ----------------        sigmv(j)       ----------------    PathLengthDiff            <br>
 Total energy [MeV]             ----------------        ejv(j)         ----------------    EnergyOfParticle            <br>
