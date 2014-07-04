@@ -72,19 +72,76 @@ Skew Quadrupole, Skew Sextupole, Skew Octupole, Skew Decapole, Skew Dodecapole, 
 | 4    | CurrentEntryDisplacementY   | zsiv(1,i) |displacement of current entry in the vertical direction |
 
 Exact Drift:
+
 | argf | SixTrackLib             |     SixTrack  |       Description        |
 | -----| ----------------------  | ------------- | -------------------------|
 | 0    |  PhysicalLengthOfBlock  |   strack(i)   |   BLOC : physical length [m] |
-| 1    |    |    |    |
-| 1    |    |    |    |
-| 1    |    |    |    |
-| 1    |    |    |    |
-| 1    |    |    |    |
-| 1    |    |    |    |
-| 1    |    |    |    |
-| 1    |    |    |    |
+| 1    |  MomentumOfReferenceParticle  | e0f   |  momentum of the reference particle [MeV/c]  |
+| 2    |  EnergyOfReferenceParticle  |  e0  |  total energy of the reference particle [MeV]  |
+| 3    |  RestMassOfParticle  | pma   | rest mass of the tracked particles [MeV/c^2]  |
+| 4    |  dppoff  |  dppoff  |  --  |
+| 5    | ElementType   | kz(ix)    |  second datum in element declaration, interpreted as type  |
+| 6    | FirstAdditionalDatum   | ed(ix)   | First Additional Datum   |
+| 7    | FrequencyOfCavity   | hsyc(ix)   |  frequency of the cavity  |
+| 8    | LagPhaseOfCavity   | phasc(ix)   | lag phase of the cavity   |
+| 9    | VoltageOfCavity   | hsy(1)   | voltage of each cavity   |
+| 10    | RFFrequencyOfCavity   | hsy(3)   | RF frequency of the cavity   |
+| 11    | PathLengthOffset   | sigmoff   | --   |
 
+multipole blocks:
+ - pure hor kick with _non_-zero length approximated by the kick: -
+ - hor kick with _non_-zero length approximated by the kick with higher pole orders: -
+ - pure hor kick with zero length approximated by the kick: -
+ - hor kick with zero length approximated by the kick with higher pole orders: -
+ - pure ver kick with _non_-zero length approximated by the kick: -
+ - ver kick with _non_-zero length approximated by the kick with higher pole orders: -
+ - pure ver kick with zero length approximated by the kick: -
+ - ver kick with zero length approximated by the kick with higher pole orders: -
 
+| argf | SixTrackLib             |     SixTrack  |       Description        |
+| -----| ----------------------  | ------------- | -------------------------|
+| 0    |  PhysicalLengthOfBlock  |   strack(i)   |   BLOC : physical length [m] |
+| 1    |  TiltComponentCos  |   tiltc(i)  |  cos(extalign(i,3)*c1m3)  |  
+| 2    |  TiltComponentSin  |   tilts(i)  |  sin(extalign(i,3)*c1m3)  |
+| 3    | CurrentEntryDisplacementX   | xsiv(1,i) |displacement of current entry in the horizontal direction|
+| 4    | CurrentEntryDisplacementY   | zsiv(1,i) |displacement of current entry in the vertical direction |
+| 5    | HorizontalBendingKick   | dki(ix,1)   | horizontal bending kick [rad] of a multipole block   |
+
+Crab Cavity:
+
+| argf | SixTrackLib             |     SixTrack  |       Description        |
+| -----| ----------------------  | ------------- | -------------------------|
+| 0    |  AmplitudeCrabCavity  | crabamp   | Amplitude of Crab Cavity [MV]   |
+| 1    | FrequencyCrabCavity   | crabfreq   | Frequency of Crab Cavity [MHz]  |
+| 2    | PhaseCrabCavity   | crabph(ix)   |  Phase Of Crab Cavity  |
+| 3    | FirstAdditionalDatum   | ed(ix)   | First Additional Datum   |
+| 4    |  RestMassOfParticle  | pma   | rest mass of the tracked particles [MeV/c^2]  |
+| 5    |  EnergyOfReferenceParticle  |  e0  |  total energy of the reference particle [MeV]  |
+| 6    |  MomentumOfReferenceParticle  | e0f   |  momentum of the reference particle [MeV/c]  |
+
+Hirata's 6D beam-beam kick:
+
+| argf | SixTrackLib             |     SixTrack  |       Description        |
+| -----| ----------------------  | ------------- | -------------------------|
+| 0    |  HorBeamBeamSeparation  | ed(ix)   | Horizontal Beam-Beam Separation   |
+| 1    | VerBeamBeamSeparation  | ek(ix)   | Vertical  Beam-Beam Separation   |
+| 5    |  EnergyOfReferenceParticle  |  e0  |  total energy of the reference particle [MeV]  |
+| 6    |  MomentumOfReferenceParticle  | e0f   |  momentum of the reference particle [MeV/c]  |
+| 4    |  RestMassOfParticle  | pma   | rest mass of the tracked particles [MeV/c^2]  |
+| 5    |  ClosedOrbitBeamX | clobeam(1,imbb(i)) | Closed Orbit X coordinate    |  
+| 5    |  ClosedOrbitBeamX | clobeam(1,imbb(i)) | Closed Orbit X coordinate    |   
+| Closed Orbit Y coordinate    |  clobeam(2,imbb(i)) |    ClosedOrbitBeamY |
+| Closed Orbit Sigma coordinate|  clobeam(3,imbb(i)) |    ClosedOrbitBeamSigma	|
+| Closed Orbit Px coordinate   |  clobeam(4,imbb(i)) |    ClosedOrbitBeamPx	|
+| Closed Orbit Py coordinate   |  clobeam(5,imbb(i)) |    ClosedOrbitBeamPy			|
+| Closed Orbit Delta coordinate|  clobeam(6,imbb(i)) |    ClosedOrbitBeamDelta	|
+| 1    |   |   |  |
+| 1    |   |   |  |
+| 1    |   |   |  |
+| 1    |   |   |  |
+| 1    |   |   |  |
+| 1    |   |   |  |
+| 1    |   |   |  |
 
 
 
@@ -106,15 +163,8 @@ Exact Drift:
 | momentum of the reference particle [MeV/c]  |   e0f          | MomentumOfReferenceParticle   |
 | rest mass of the tracked particles [MeV/c^2]  |   pma     | RestMassOfParticle |
 | Path Length Offset  |   sigmoff(i)       |  PathLengthOff     |
-| second datum in element declaration, interpreted as type |  xv(1,j)          | x=coord[0]       |
-| x-horizontal position [mm] |   kz(ix)          |  ElementType   |
-| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
-| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
-| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
-| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
-| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
-| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
-| frequency' of the cavity     |    hsyc(ix)   |   FrequencyOfCavity |
+| second datum in element declaration, interpreted as type |  kz(ix)          |  ElementType   |
+| frequency' of the cavity     |       |   FrequencyOfCavity |
 | lag phase of the cavity|     phasc(ix) |   LagPhaseOfCavity	|
 | voltage of each cavity |     hsy(1)    |   VoltageOfCavity	|
 | RF frequency of the cavity   |     hsy(3)    |   RFFrequencyOfCavity	|
