@@ -1,37 +1,37 @@
 For coord Array:
 
 
-| Description                |        SixTrack   |    SixTrackLib |
-|----------------------------|-------------------|----------------|
-| x-horizontal position [mm] |  xv(1,j)          | x=coord[0]       |
-| y-vertical position  [mm]  |   xv(2,j)         | y=coord[1]       |
-| x'-horizontal direction [1e-3]  |  yv(1,j)     | xp= coord[2]     |
-| y'-vertical direction [1e-3]  |   yv(2,j)     |  yp = coord[3]     |
-|p / p(j)    |    oidpsv(j)       |RatioPtoPj	=coord[4]       |
-| Path length difference [mm] |  sigmv(j)   |  PathLengthDiff = coord[5]     |
-| Total energy [MeV]  |   ejv(j)      | EnergyOfParticle = coord[6]     |
-| Momentum [MeV/c]   | ejfv(j)     | MomentumOfParticle  = coord[7]     |
-| Delta(p) / p  |   dpsv(j)      |  RatioDeltaPtoPj    = coord[8]     |
-|1000*(Delta(p)/p)/(1+Delta(p)/p) |  dpsv1(j)      | RatioDeltaPtoPj1  = coord[9]     |
-| 1+Delta(p)/p   |   dpd(j)          | OnePlusRatioDeltaPtoP =coord[10]       |
-|sqrt(1+Delta(p)/p )  |   dpsq(j)          | SqrtOnePlusRatioDeltaPtoP	=coord[11]       |
-| Beta / Beta(j) | rvv(j)         |  RatioBetaToBetaj	=coord[12]       |
-| -- | ejfv0(j)        | MomentumOfParticle0 =coord[13]       |
-| -- |  crxb(j)        | crxbj = coord[14]    |
-| --  |  crzb(j)          | crzbj = coord[15]     |
-| -- |  cbxb(j)         | cbxbj = coord[16]    |
-| -- |  cbzb(j)         | cbzbj = coord[17]    |
-| -- |   xbb(j)         |  xbbj = coord[18]   |
-| --  | zbb(j)      |zbbj = coord[19]      |           
-| --  |  crkveb(j)         |crkvebj = coord[22]  |
-| -- |  cikveb(j)         |cikvebj = coord[23]    |
-| -- |  rkb(j)       | rkb(j) = coord[24]     |
-| Modified value of x for Hirata BeamBeam |  thin6d(1,j)          | ModifiedX = coord[25] |
-| Modified value of x' for Hirata BeamBeam  |  thin6d(2,j)          | ModifiedXp = coord[26]   |
-| Modified value of y for Hirata BeamBeam  |  thin6d(3,j)        | ModifiedY = coord[27] |
-| Modified value of y' for Hirata BeamBeam  |  thin6d(4,j)           |  ModifiedYp = coord[28]  |
-| Modified value of Sigma for Hirata BeamBeam |  thin6d(5,j)        | ModifiedSigma = coord[29] |
-|Modified value of Delta for Hirata BeamBeam |  thin6d(6,j)        | ModifiedDelta = coord[30] |
+|  coord |    SixTrackLib |        SixTrack   | Description                |
+| ------- |----------------|-------------------|----------------------------|
+|  0        | x    |  xv(1,j)          | x-horizontal position [mm] |
+|  1        | y    |   xv(2,j)         | y-vertical position  [mm]  |
+|  2      | xp    |  yv(1,j)     | x'-horizontal direction [1e-3]  |
+|  3      |  yp     |   yv(2,j)     | y'-vertical direction [1e-3]  |
+|  4        |RatioPtoPj	    |    oidpsv(j)       |p / p(j)    |
+|  5      |  PathLengthDiff     |  sigmv(j)   | Path length difference [mm] |
+|  6      | EnergyOfParticle     |   ejv(j)      | Total energy [MeV]  |
+|  7      | MomentumOfParticle      | ejfv(j)     | Momentum [MeV/c]   |
+|  8      |  RatioDeltaPtoPj        |   dpsv(j)      | Delta(p) / p  |
+|  9      | RatioDeltaPtoPj1      |  dpsv1(j)      |1000*(Delta(p)/p)/(1+Delta(p)/p) |
+|  10        | OnePlusRatioDeltaPtoP     |   dpd(j)          | 1+Delta(p)/p   |
+|  11        | SqrtOnePlusRatioDeltaPtoP	    |   dpsq(j)          |sqrt(1+Delta(p)/p )  |
+|  12        |  RatioBetaToBetaj	    | rvv(j)         | Beta / Beta(j) |
+|  13        | MomentumOfParticle0     | ejfv0(j)        | -- |
+|  14     | crxbj     |  crxb(j)        | -- |
+|  15      | crzbj     |  crzb(j)          | --  |
+|  16     | cbxbj     |  cbxb(j)         | -- |
+|  17     | cbzbj     |  cbzb(j)         | -- |
+|  18    |  xbbj     |   xbb(j)         | -- |
+|  19       |zbbj     | zbb(j)      | --  |           
+|  22   |crkvebj     |  crkveb(j)         | --  |
+|  23     |cikvebj     |  cikveb(j)         | -- |
+|  24      | rkb(j)     |  rkb(j)       | -- |
+|  25  | ModifiedX     |  thin6d(1,j)          | Modified value of x for Hirata BeamBeam |
+|  26    | ModifiedXp     |  thin6d(2,j)          | Modified value of x' for Hirata BeamBeam  |
+|  27  | ModifiedY     |  thin6d(3,j)        | Modified value of y for Hirata BeamBeam  |
+|  28   |  ModifiedYp     |  thin6d(4,j)           | Modified value of y' for Hirata BeamBeam  |
+|  29  | ModifiedSigma     |  thin6d(5,j)        | Modified value of Sigma for Hirata BeamBeam |
+|  30  | ModifiedDelta     |  thin6d(6,j)        |Modified value of Delta for Hirata BeamBeam |
 
 For argf Array:									
 
