@@ -125,66 +125,68 @@ Hirata's 6D beam-beam kick:
 | -----| ----------------------  | ------------- | -------------------------|
 | 0    |  HorBeamBeamSeparation  | ed(ix)   | Horizontal Beam-Beam Separation   |
 | 1    | VerBeamBeamSeparation  | ek(ix)   | Vertical  Beam-Beam Separation   |
-| 5    |  EnergyOfReferenceParticle  |  e0  |  total energy of the reference particle [MeV]  |
-| 6    |  MomentumOfReferenceParticle  | e0f   |  momentum of the reference particle [MeV/c]  |
+| 2    |  EnergyOfReferenceParticle  |  e0  |  total energy of the reference particle [MeV]  |
+| 3    |  MomentumOfReferenceParticle  | e0f   |  momentum of the reference particle [MeV/c]  |
 | 4    |  RestMassOfParticle  | pma   | rest mass of the tracked particles [MeV/c^2]  |
 | 5    |  ClosedOrbitBeamX | clobeam(1,imbb(i)) | Closed Orbit X coordinate    |  
-| 5    |  ClosedOrbitBeamX | clobeam(1,imbb(i)) | Closed Orbit X coordinate    |   
-| Closed Orbit Y coordinate    |  clobeam(2,imbb(i)) |    ClosedOrbitBeamY |
-| Closed Orbit Sigma coordinate|  clobeam(3,imbb(i)) |    ClosedOrbitBeamSigma	|
-| Closed Orbit Px coordinate   |  clobeam(4,imbb(i)) |    ClosedOrbitBeamPx	|
-| Closed Orbit Py coordinate   |  clobeam(5,imbb(i)) |    ClosedOrbitBeamPy			|
-| Closed Orbit Delta coordinate|  clobeam(6,imbb(i)) |    ClosedOrbitBeamDelta	|
-| 1    |   |   |  |
-| 1    |   |   |  |
-| 1    |   |   |  |
-| 1    |   |   |  |
-| 1    |   |   |  |
-| 1    |   |   |  |
-| 1    |   |   |  |
+| 6    |  ClosedOrbitBeamY | clobeam(2,imbb(i)) | Closed Orbit Y coordinate    | 
+| 7    |  ClosedOrbitBeamSigma | clobeam(3,imbb(i)) | Closed Orbit Sigma coordinate    | 
+| 8    |  ClosedOrbitBeamPx | clobeam(4,imbb(i)) | Closed Orbit Px coordinate    | 
+| 9    |  ClosedOrbitBeamPy | clobeam(5,imbb(i)) | Closed Orbit Py coordinate    | 
+| 10    |  ClosedOrbitBeamDelta | clobeam(6,imbb(i)) | Closed Orbit Delta coordinate    |  
+| 11   |   BeamOffsetX |  beamoff(1,imbb(i)) |  Beam Offset X  | 
+| 12   |   BeamOffsetY |  beamoff(2,imbb(i)) |  Beam Offset Y  | 
+| 13   |   BeamOffsetSigma |  beamoff(3,imbb(i)) |  Beam Offset Sigma  | 
+| 14   |   BeamOffsetPx |  beamoff(4,imbb(i)) |  Beam Offset Px  | 
+| 15   |   BeamOffsetPy |  beamoff(5,imbb(i)) |  Beam Offset Py  | 
+| 16   |   BeamOffsetDelta |  beamoff(6,imbb(i)) |  Beam Offset Delta  | 
 
+Accelerating cavity:
 
+| argf | SixTrackLib             |     SixTrack  |       Description        |
+| -----| ----------------------  | ------------- | -------------------------|
+| 0    |  idz1 | idz(1)  | -- |
+| 1    |  idz2 | idz(1)  | -- |
+| 2    |  cotr_irrtr_1 | cotr(irrtr,1)  | -- |
+| 3    |  cotr_irrtr_2 | cotr(irrtr,2)  | -- |
+| 4    |  cotr_irrtr_3 | cotr(irrtr,3)  | -- |
+| 5    |  cotr_irrtr_4 | cotr(irrtr,4)  | -- |
+| 6    |  cotr_irrtr_5 | cotr(irrtr,5)  | -- |
+| 7    |  cotr_irrtr_6 | cotr(irrtr,6)  | -- |
+| 8    |  rrtr_irrtr_5_1 | rrtr(irrtr,5,1)  | -- |
+| 9    |  rrtr_irrtr_5_2 | rrtr(irrtr,5,2)  | -- |
+| 10    |  rrtr_irrtr_5_3 | rrtr(irrtr,5,3)  | -- |
+| 11   |  rrtr_irrtr_5_4 | rrtr(irrtr,5,4)  | -- |
+| 12   |  rrtr_irrtr_5_6 | rrtr(irrtr,5,6)  | -- |
+| 13   |  rrtr_irrtr_1_1 | rrtr(irrtr,1,1)  | -- |
+| 14   |  rrtr_irrtr_1_2 | rrtr(irrtr,1,2)  | -- |
+| 15   |  rrtr_irrtr_1_6 | rrtr(irrtr,1,6)  | -- |
+| 16   |  rrtr_irrtr_2_1 | rrtr(irrtr,2,1)  | -- |
+| 17   |  rrtr_irrtr_2_2 | rrtr(irrtr,2,2)  | -- |
+| 18   |  rrtr_irrtr_2_6 | rrtr(irrtr,2,6)  | -- |
+| 19   |  rrtr_irrtr_3_3 | rrtr(irrtr,3,3)  | -- |
+| 20   |  rrtr_irrtr_3_4 | rrtr(irrtr,3,4)  | -- |
+| 21   |  rrtr_irrtr_3_6 | rrtr(irrtr,3,6)  | -- |
+| 22   |  rrtr_irrtr_4_3 | rrtr(irrtr,4,3)  | -- |
+| 23   |  rrtr_irrtr_4_4 | rrtr(irrtr,4,4)  | -- |
+| 24   |  rrtr_irrtr_4_6 | rrtr(irrtr,4,6)  | -- |
 
-| Description                |        SixTrack   |    SixTrackLib |
-|----------------------------|-------------------|----------------|
-| BLOC : physical length [m]  |  strack(i)          |  PhysicalLengthOfBlock    |	
-| strack(i)*tiltc(i)   |   strackc(i)          | LengthElementTiltCos	     |	
-| strack(i)*tilts(i)    |   stracks(i)        | LengthElementTiltSin	     |	
-| cos(extalign(i,3)*c1m3)  |   tiltc(i)          | TiltComponentCos	      |	
-| sin(extalign(i,3)*c1m3)    |   tilts(i)             |  TiltComponentSin     |	
-| displacement of current entry in the horizontal direction |   xsiv(1,i) | CurrentEntryDisplacementX |	
-| displacement of current entry in the vertical  direction |  zsiv(1,i)|CurrentEntryDisplacementY |
-| Frequency Of Crab Cavity |  crabfreq    | FrequencyCrabCavity       |	
-| Amplitude crab cavity order2  |  crabamp2           | AmplitudeCrabCavity2 |	
-|  Phase of crab Cavity order2 |  crabph2(ix)        | PhaseCrabCavity2  |	
-| First Additional Datum  |  ed(ix)        | FirstAdditionalDatum      |	
-| Second Additional Datum  |  ek(ix)      |  SecondAdditionalDatum   |	
-| total energy of the reference particle [MeV] |   e0          | EnergyOfReferenceParticle   |
-| momentum of the reference particle [MeV/c]  |   e0f          | MomentumOfReferenceParticle   |
-| rest mass of the tracked particles [MeV/c^2]  |   pma     | RestMassOfParticle |
-| Path Length Offset  |   sigmoff(i)       |  PathLengthOff     |
-| second datum in element declaration, interpreted as type |  kz(ix)          |  ElementType   |
-| frequency' of the cavity     |       |   FrequencyOfCavity |
-| lag phase of the cavity|     phasc(ix) |   LagPhaseOfCavity	|
-| voltage of each cavity |     hsy(1)    |   VoltageOfCavity	|
-| RF frequency of the cavity   |     hsy(3)    |   RFFrequencyOfCavity	|
-| horizontal bending kick [rad] of a multipole block  |    dki(ix,1)  | HorizontalBendingKick		|
-| Switch to turn on linear coupling (0: off, 1: on)     |    ibbc | SwitchToLinearCoupling	|
-| Closed Orbit X coordinate    |  clobeam(1,imbb(i)) |    ClosedOrbitBeamX		|
-| Closed Orbit Y coordinate    |  clobeam(2,imbb(i)) |    ClosedOrbitBeamY		|
-| Closed Orbit Sigma coordinate|  clobeam(3,imbb(i)) |    ClosedOrbitBeamSigma		|
-| Closed Orbit Px coordinate   |  clobeam(4,imbb(i)) |    ClosedOrbitBeamPx	|
-| Closed Orbit Py coordinate   |  clobeam(5,imbb(i)) |    ClosedOrbitBeamPy			|
-| Closed Orbit Delta coordinate|  clobeam(6,imbb(i)) |    ClosedOrbitBeamDelta	|
-| Square Of SigmaN for X |  sigman2(1,imbb(i)) |    SquareOfSigmaNX		|
-| Square Of SigmaN for Y |  sigman2(2,imbb(i)) |    SquareOfSigmaNY		|
-| Beam Offset X    |   beamoff(1,imbb(i))|     BeamOffsetX	|
-| Beam Offset Y    |   beamoff(2,imbb(i))|     BeamOffsetY	|
-| Beam Offset Sigma|   beamoff(3,imbb(i))|     BeamOffsetSigma		|
-| Beam Offset Px   |   beamoff(4,imbb(i))|     BeamOffsetPx	|
-| Beam Offset Py   |   beamoff(5,imbb(i))|     BeamOffsetPy		|
-| Beam Offset Delta|   beamoff(6,imbb(i))|     BeamOffsetDelta	|
-|  --     |   bbcu(imbb(i),11)  |     bbcu11		|
-|  --   |   bbcu(imbb(i),12)  |     bbcu12		|
-		
-		
+Dipedge Element:
+
+| argf | SixTrackLib             |     SixTrack  |       Description        |
+| -----| ----------------------  | ------------- | -------------------------|
+| 0    |  PhysicalLengthOfBlock  |   strack(i)   |   BLOC : physical length [m] |
+| 1    |  TiltComponentCos  |   tiltc(i)  |  cos(extalign(i,3)*c1m3)  |  
+| 2    |  TiltComponentSin  |   tilts(i)  |  sin(extalign(i,3)*c1m3)  |
+| 3    | CurrentEntryDisplacementX   | xsiv(1,i) |displacement of current entry in the horizontal direction|
+| 4    | CurrentEntryDisplacementY   | zsiv(1,i) |displacement of current entry in the vertical direction |
+| 5    |  PhysicalLengthOfBlockHorComp | strackx(i)  | Horizontal Component Of Physical Length Of Block |
+| 6    |  PhysicalLengthOfBlockVerComp | strackz(i)  | Vertical Component Of Physical Length Of Block |
+
+Solenoid:
+
+| argf | SixTrackLib             |     SixTrack  |       Description        |
+| -----| ----------------------  | ------------- | -------------------------|
+| 0    |  PhysicalLengthOfBlockHorComp | strackx(i)  | Horizontal Component Of Physical Length Of Block |
+| 1    |  PhysicalLengthOfBlockVerComp | strackz(i)  | Vertical Component Of Physical Length Of Block |
+
