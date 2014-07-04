@@ -1,5 +1,4 @@
-For coord Array:
-
+**For coord Array:**
 
 |  coord |    SixTrackLib |        SixTrack   | Description                |
 | ------- |----------------|-------------------|----------------------------|
@@ -33,7 +32,61 @@ For coord Array:
 |  29  | ModifiedSigma     |  thin6d(5,j)        | Modified value of Sigma for Hirata BeamBeam |
 |  30  | ModifiedDelta     |  thin6d(6,j)        |Modified value of Delta for Hirata BeamBeam |
 
-For argf Array:									
+**For argf Array:-**									
+
+Horizontal dipole:
+
+| argf | SixTrackLib             |     SixTrack  |       Description        |
+| -----| ----------------------  | ------------- | -------------------------|
+| 0    |  PhysicalLengthOfBlock  |   strack(i)   |   BLOC : physical length [m] |
+| 1    |  TiltComponentCos  |   tiltc(i)  |  cos(extalign(i,3)*c1m3)  |  
+| 2    |  TiltComponentSin  |   tilts(i)  |  sin(extalign(i,3)*c1m3)  |
+
+Vertical dipole:
+
+| argf | SixTrackLib             |     SixTrack  |       Description        |
+| -----| ----------------------  | ------------- | -------------------------|
+| 0    |  PhysicalLengthOfBlock  |   strack(i)   |   BLOC : physical length [m] |
+| 1    |  TiltComponentCos  |   tiltc(i)  |  cos(extalign(i,3)*c1m3)  |  
+| 2    |  TiltComponentSin  |   tilts(i)  |  sin(extalign(i,3)*c1m3)  |
+
+Normal Quadrupole, Normal Sextupole, Normal Octupole, Normal Decapole, Normal Dodecapole, Normal 14-pole, Normal 16-pole, Normal 18-pole, Normal 20-pole:
+
+| argf | SixTrackLib             |     SixTrack  |       Description        |
+| -----| ----------------------  | ------------- | -------------------------|
+| 0    |  PhysicalLengthOfBlock  |   strack(i)   |   BLOC : physical length [m] |
+| 1    |  TiltComponentCos  |   tiltc(i)  |  cos(extalign(i,3)*c1m3)  |  
+| 2    |  TiltComponentSin  |   tilts(i)  |  sin(extalign(i,3)*c1m3)  |
+| 3    | CurrentEntryDisplacementX   | xsiv(1,i) |displacement of current entry in the horizontal direction|
+| 4    | CurrentEntryDisplacementY   | zsiv(1,i) |displacement of current entry in the vertical direction |
+
+
+Skew Quadrupole, Skew Sextupole, Skew Octupole, Skew Decapole, Skew Dodecapole, Skew 14-pole, Skew 16-pole, Skew 18-pole, Skew 20-pole:
+
+| argf | SixTrackLib             |     SixTrack  |       Description        |
+| -----| ----------------------  | ------------- | -------------------------|
+| 0    |  PhysicalLengthOfBlock  |   strack(i)   |   BLOC : physical length [m] |
+| 1    |  TiltComponentCos  |   tiltc(i)  |  cos(extalign(i,3)*c1m3)  |  
+| 2    |  TiltComponentSin  |   tilts(i)  |  sin(extalign(i,3)*c1m3)  |
+| 3    | CurrentEntryDisplacementX   | xsiv(1,i) |displacement of current entry in the horizontal direction|
+| 4    | CurrentEntryDisplacementY   | zsiv(1,i) |displacement of current entry in the vertical direction |
+
+Exact Drift:
+| argf | SixTrackLib             |     SixTrack  |       Description        |
+| -----| ----------------------  | ------------- | -------------------------|
+| 0    |  PhysicalLengthOfBlock  |   strack(i)   |   BLOC : physical length [m] |
+| 1    |    |    |    |
+| 1    |    |    |    |
+| 1    |    |    |    |
+| 1    |    |    |    |
+| 1    |    |    |    |
+| 1    |    |    |    |
+| 1    |    |    |    |
+| 1    |    |    |    |
+
+
+
+
 
 | Description                |        SixTrack   |    SixTrackLib |
 |----------------------------|-------------------|----------------|
