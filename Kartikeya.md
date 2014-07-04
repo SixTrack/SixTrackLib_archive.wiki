@@ -155,7 +155,7 @@ Accelerating cavity:
 | 7    |  cotr_irrtr_6 | cotr(irrtr,6)  | -- |
 | 8    |  rrtr_irrtr_5_1 | rrtr(irrtr,5,1)  | -- |
 | 9    |  rrtr_irrtr_5_2 | rrtr(irrtr,5,2)  | -- |
-| 10    |  rrtr_irrtr_5_3 | rrtr(irrtr,5,3)  | -- |
+| 10   |  rrtr_irrtr_5_3 | rrtr(irrtr,5,3)  | -- |
 | 11   |  rrtr_irrtr_5_4 | rrtr(irrtr,5,4)  | -- |
 | 12   |  rrtr_irrtr_5_6 | rrtr(irrtr,5,6)  | -- |
 | 13   |  rrtr_irrtr_1_1 | rrtr(irrtr,1,1)  | -- |
@@ -190,3 +190,76 @@ Solenoid:
 | 0    |  PhysicalLengthOfBlockHorComp | strackx(i)  | Horizontal Component Of Physical Length Of Block |
 | 1    |  PhysicalLengthOfBlockVerComp | strackz(i)  | Vertical Component Of Physical Length Of Block |
 
+AC Dipole:
+
+| argf | SixTrackLib             |     SixTrack  |       Description        |
+| -----| ----------------------  | ------------- | -------------------------|
+| 0    |  TiltComponentCos  |   tiltc(i)  |  cos(extalign(i,3)*c1m3)  |  
+| 1    |  TiltComponentSin  |   tilts(i)  |  sin(extalign(i,3)*c1m3)  |
+| 2    |  xory |  xory |  -- |
+| 3    |  ACDipoleAmplitude |  acdipamp |  Amplitude Of AC Dipole [KeV/c] |
+| 4    |  ACDipoleAmplitudeHorComp |  acdipamp1 |  Horizontal Component of AC Dipole Amplitude |
+| 5    |  ACDipoleAmplitudeVerComp |  acdipamp2 |  Vertical Component of AC Dipole Amplitude |
+| 6    |  nramp1 |  nramp1 |  -- |
+| 7    |  nramp2 |  nramp2 |  -- |
+| 8    |  nac |  nac |  -- |
+| 9    |  nplato |  nplato |  -- |
+| 10   |  Qd |  qd |  [tune units] |
+| 11   |  ACPhase |  acphase |  [radians] |
+
+Wire:
+
+| argf | SixTrackLib             |     SixTrack  |       Description        |
+| -----| ----------------------  | ------------- | -------------------------|
+| 0   |  embl |  embl | -- |
+| 1   |  tx |  tx |  -- |
+| 2   |  ty |  ty |  -- |
+| 3   |  lin |  lin |  -- |
+| 4   |  rx |  rx |  -- |
+| 5   |  ry |  ry |  -- |
+| 6   |  cur |  cur |  -- |
+| 7   |  chi |  chi |  -- |
+| 8   |  l |  l |  -- |
+| 9   |  leff |  leff |  -- |
+
+JBG RF CC Multipoles:
+
+| argf | SixTrackLib             |     SixTrack  |       Description        |
+| -----| ----------------------  | ------------- | -------------------------|
+| 0   |  CurrentEntryDisplacementX |  xsiv(1,i) | displacement of current entry in the horizontal direction |
+| 1   |  CurrentEntryDisplacementY |  zsiv(1,i) | displacement of current entry in the vertical direction |
+| 2    |  TiltComponentCos  |   tiltc(i)  |  cos(extalign(i,3)*c1m3)  |  
+| 3    |  TiltComponentSin  |   tilts(i)  |  sin(extalign(i,3)*c1m3)  |
+| 4    | FrequencyCrabCavity   | crabfreq   | Frequency of Crab Cavity [MHz]  |
+| 5   |  AmplitudeCrabCavity##i  |  crabamp##i | Amplitude crab cavity order##i |
+| 6   |  PhaseCrabCavity##i |  crabph##i |  Phase of crab Cavity order##i |
+| 7    |  EnergyOfReferenceParticle  |  e0  |  total energy of the reference particle [MeV]  |
+| 8    |  MomentumOfReferenceParticle  | e0f   |  momentum of the reference particle [MeV/c]  |
+| 9    |  RestMassOfParticle  | pma   | rest mass of the tracked particles [MeV/c^2]  |
+
+Beam-Beam Element:
+
+| argf | SixTrackLib             |     SixTrack  |       Description        |
+| -----| ----------------------  | ------------- | -------------------------|
+| 0    |  HorBeamBeamSeparation  | ed(ix)   | Horizontal Beam-Beam Separation   |
+| 1    | VerBeamBeamSeparation  | ek(ix)   | Vertical  Beam-Beam Separation   |
+| 2    |  PhysicalLengthOfBlock  |   strack(i)   |   BLOC : physical length [m] |
+| 3   |  SwitchToLinearCoupling |  ibcc | Switch to turn on linear coupling (0: off, 1: on) |
+| 4    |  ClosedOrbitBeamX | clobeam(1,imbb(i)) | Closed Orbit X coordinate    |  
+| 5    |  ClosedOrbitBeamY | clobeam(2,imbb(i)) | Closed Orbit Y coordinate    | 
+| 6    |  ClosedOrbitBeamSigma | clobeam(3,imbb(i)) | Closed Orbit Sigma coordinate    | 
+| 7    |  ClosedOrbitBeamPx | clobeam(4,imbb(i)) | Closed Orbit Px coordinate    | 
+| 8    |  ClosedOrbitBeamPy | clobeam(5,imbb(i)) | Closed Orbit Py coordinate    | 
+| 9    |  ClosedOrbitBeamDelta | clobeam(6,imbb(i)) | Closed Orbit Delta coordinate    |  
+| 10    |   BeamOffsetX |  beamoff(1,imbb(i)) |  Beam Offset X  | 
+| 11   |   BeamOffsetY |  beamoff(2,imbb(i)) |  Beam Offset Y  | 
+| 12   |   BeamOffsetSigma |  beamoff(3,imbb(i)) |  Beam Offset Sigma  | 
+| 13   |   BeamOffsetPx |  beamoff(4,imbb(i)) |  Beam Offset Px  | 
+| 14   |   BeamOffsetPy |  beamoff(5,imbb(i)) |  Beam Offset Py  | 
+| 15   |   BeamOffsetDelta |  beamoff(6,imbb(i)) |  Beam Offset Delta  | 
+| 16   |  bbcu(imbb(i),11) |  bbcu11 |  -- |
+| 17   |  bbcu(imbb(i),12) |  bbcu12 |  -- |
+| 18   |  SigmaNqX |  sigmanq(1,imbb(i)) |  -- |
+| 19   |  SigmaNqY |  sigmanq(2,imbb(i)) |  -- |
+| 20  |  SquareOfSigmaNX | sigman2(1,imbb(i)) | -- |
+| 21  |  SquareOfSigmaNY | sigman2(2,imbb(i)) | -- |
