@@ -20,17 +20,36 @@
 |  15      | crzbj     |  crzb(j)          | --  |
 |  16     | cbxbj     |  cbxb(j)         | -- |
 |  17     | cbzbj     |  cbzb(j)         | -- |
-|  18    |  xbbj     |   xbb(j)         | -- |
-|  19       |zbbj     | zbb(j)      | --  |           
-|  22   |crkvebj     |  crkveb(j)         | --  |
-|  23     |cikvebj     |  cikveb(j)         | -- |
-|  24      | rkb(j)     |  rkb(j)       | -- |
-|  25  | ModifiedX     |  thin6d(1,j)          | Modified value of x for Hirata BeamBeam |
-|  26    | ModifiedXp     |  thin6d(2,j)          | Modified value of x' for Hirata BeamBeam  |
-|  27  | ModifiedY     |  thin6d(3,j)        | Modified value of y for Hirata BeamBeam  |
-|  28   |  ModifiedYp     |  thin6d(4,j)           | Modified value of y' for Hirata BeamBeam  |
-|  29  | ModifiedSigma     |  thin6d(5,j)        | Modified value of Sigma for Hirata BeamBeam |
-|  30  | ModifiedDelta     |  thin6d(6,j)        |Modified value of Delta for Hirata BeamBeam |
+|  18     | bl1v_1_1_j_ix | bl1v(1,1,j,ix) | -- |
+|  19     | bl1v_2_1_j_ix | bl1v(2,1,j,ix) | -- |
+|  20     | bl1v_3_1_j_ix | bl1v(3,1,j,ix) | -- |
+|  21     | bl1v_4_1_j_ix | bl1v(4,1,j,ix) | -- |
+|  22     | bl1v_5_1_j_ix | bl1v(5,1,j,ix) | -- |
+|  23     | bl1v_6_1_j_ix | bl1v(6,1,j,ix) | -- |
+|  24     | as_1_1_j_jx   | as(1,1,j,jx)   | -- |
+|  25     | as_2_1_j_jx   | as(2,1,j,jx)   | -- |
+|  26     | as_3_1_j_jx   | as(3,1,j,jx)   | -- |
+|  27     | as_4_1_j_jx   | as(4,1,j,jx)   | -- |
+|  28     | as_5_1_j_jx   | as(5,1,j,jx)   | -- |
+|  29     | as_6_1_j_jx   | as(6,1,j,jx)   | -- |
+|  30     | as_1_2_j_jx   | as(1,2,j,jx)   | -- |
+|  31     | as_2_2_j_jx   | as(2,2,j,jx)   | -- |
+|  32     | as_3_2_j_jx   | as(3,2,j,jx)   | -- |
+|  33     | as_4_2_j_jx   | as(4,2,j,jx)   | -- |
+|  34     | as_5_2_j_jx   | as(5,2,j,jx)   | -- |
+|  35     | as_6_2_j_jx   | as(6,2,j,jx)   | -- |
+|  36     | al_1_1_j_jx   | al(1,1,j,jx)   | -- |
+|  37     | al_2_1_j_jx   | al(2,1,j,jx)   | -- |
+|  38     | al_3_1_j_jx   | al(3,1,j,jx)   | -- |
+|  39     | al_4_1_j_jx   | al(4,1,j,jx)   | -- |
+|  40     | al_5_1_j_jx   | al(5,1,j,jx)   | -- |
+|  41     | al_6_1_j_jx   | al(6,1,j,jx)   | -- |
+|  42     | al_1_2_j_jx   | al(1,2,j,jx)   | -- |
+|  43     | al_2_2_j_jx   | al(2,2,j,jx)   | -- |
+|  44     | al_3_2_j_jx   | al(3,2,j,jx)   | -- |
+|  45     | al_4_2_j_jx   | al(4,2,j,jx)   | -- |
+|  46     | al_5_2_j_jx   | al(5,2,j,jx)   | -- |
+|  47     | al_6_2_j_jx   | al(6,2,j,jx)   | -- |
 
 **For argf Array:-**									
 
@@ -71,7 +90,7 @@ Skew Quadrupole, Skew Sextupole, Skew Octupole, Skew Decapole, Skew Dodecapole, 
 | 3    | CurrentEntryDisplacementX   | xsiv(1,i) |displacement of current entry in the horizontal direction|
 | 4    | CurrentEntryDisplacementY   | zsiv(1,i) |displacement of current entry in the vertical direction |
 
-Exact Drift:
+Thin6d Accelarating Cavity:
 
 | argf | SixTrackLib             |     SixTrack  |       Description        |
 | -----| ----------------------  | ------------- | -------------------------|
@@ -88,15 +107,29 @@ Exact Drift:
 | 10    | RFFrequencyOfCavity   | hsy(3)   | RF frequency of the cavity   |
 | 11    | PathLengthOffset   | sigmoff   | --   |
 
-multipole blocks:
+thin6dua accelarating cavity :
+
+| argf | SixTrackLib             |     SixTrack  |       Description        |
+| -----| ----------------------  | ------------- | -------------------------|
+| 0    |  RestMassOfParticle  | pma   | rest mass of the tracked particles [MeV/c^2]  |
+| 1    |  dppoff  |  dppoff  |  --  |
+| 2    | ElementType   | kz(ix)    |  second datum in element declaration, interpreted as type  |
+| 3    | FrequencyOfCavity   | hsyc(ix)   |  frequency of the cavity  |
+| 4    | LagPhaseOfCavity   | phasc(ix)   | lag phase of the cavity   |
+| 5    | VoltageOfCavity   | hsy(1)   | voltage of each cavity   |
+| 6    | RFFrequencyOfCavity   | hsy(3)   | RF frequency of the cavity   |
+| 7    | PathLengthOffset   | sigmoff   | --   |
+| 8    |  EnergyOfReferenceParticle  |  e0  |  total energy of the reference particle [MeV]  |
+| 9    |  MomentumOfReferenceParticle  | e0f   |  momentum of the reference particle [MeV/c]  |
+| 10    |  SynchrotronAccelarationPhase  |   phas   |   Synchrotron acceleration phase [rad] |
+| 11    |  HorBeamBeamSeparation  | ed(ix)   | Horizontal Beam Beam Separation   |
+
+
+multipole blocks : thin6d, thin4d :-
  - pure hor kick with _non_-zero length approximated by the kick: -
  - hor kick with _non_-zero length approximated by the kick with higher pole orders: -
  - pure hor kick with zero length approximated by the kick: -
  - hor kick with zero length approximated by the kick with higher pole orders: -
- - pure ver kick with _non_-zero length approximated by the kick: -
- - ver kick with _non_-zero length approximated by the kick with higher pole orders: -
- - pure ver kick with zero length approximated by the kick: -
- - ver kick with zero length approximated by the kick with higher pole orders: -
 
 | argf | SixTrackLib             |     SixTrack  |       Description        |
 | -----| ----------------------  | ------------- | -------------------------|
@@ -106,6 +139,20 @@ multipole blocks:
 | 3    | CurrentEntryDisplacementX   | xsiv(1,i) |displacement of current entry in the horizontal direction|
 | 4    | CurrentEntryDisplacementY   | zsiv(1,i) |displacement of current entry in the vertical direction |
 | 5    | HorizontalBendingKick   | dki(ix,1)   | horizontal bending kick [rad] of a multipole block   |
+
+ - pure ver kick with _non_-zero length approximated by the kick: -
+ - ver kick with _non_-zero length approximated by the kick with higher pole orders: -
+ - pure ver kick with zero length approximated by the kick: -
+ - ver kick with zero length approximated by the kick with higher pole orders: 
+
+| argf | SixTrackLib             |     SixTrack  |       Description        |
+| -----| ----------------------  | ------------- | -------------------------|
+| 0    |  PhysicalLengthOfBlock  |   strack(i)   |   BLOC : physical length [m] |
+| 1    |  TiltComponentCos  |   tiltc(i)  |  cos(extalign(i,3)*c1m3)  |  
+| 2    |  TiltComponentSin  |   tilts(i)  |  sin(extalign(i,3)*c1m3)  |
+| 3    | CurrentEntryDisplacementX   | xsiv(1,i) |displacement of current entry in the horizontal direction|
+| 4    | CurrentEntryDisplacementY   | zsiv(1,i) |displacement of current entry in the vertical direction |
+| 5    | VerticalBendingKick   | dki(ix,2)   | vertical bending kick [rad] of a multipole block   |
 
 Crab Cavity:
 
@@ -140,8 +187,21 @@ Hirata's 6D beam-beam kick:
 | 14   |   BeamOffsetPx |  beamoff(4,imbb(i)) |  Beam Offset Px  | 
 | 15   |   BeamOffsetPy |  beamoff(5,imbb(i)) |  Beam Offset Py  | 
 | 16   |   BeamOffsetDelta |  beamoff(6,imbb(i)) |  Beam Offset Delta  | 
+| 17   |   CrossingAngle | parbe(ix,1)  | Crossing Angle |
+| 18   |   NumberOfSlices | parbe(ix,2)  | Number Of Slices |
+| 19   |   CrossingPlaneAngle | parbe(ix,3)  | Crossing Plane Angle |
+| 20   |   StrengthOfSlice * NumberOfSlices | parbe(ix,4)  | Total Strength of all slices |
+| 21   |   CrossingAngle2 | parbe(ix,5)  | Crossing Angle (same as CrossingAngle) |
+| 22   |   SwitchToFastBeamBeamAlgo | ibtyp | Switch to turn on fast beam-beam algorithm (0: off, 1: on) |
+| 23   |   SwitchToLinearCoupling   | ibbc  | Switch to turn on linear coupling (0: off, 1: on) |
+| 24   |   RMSBunchLengthS    | sigz  | RMS bunch Length |
+| 25   |   ibb | imbb(i) | -- |
+| 26   |   bcu[ibb-1][0] | bbcu(imbb(i),1) | -- |
+| 27   |   bcu[ibb-1][1] | bbcu(imbb(i),2) | -- |
+| ..   |    .. | .. |
+| 37   |   bcu[ibb-1][11] | bbcu(imbb(i),12) | -- |
 
-Accelerating cavity:
+Thin6d Accelerating cavity, Thin4d Accelarating Cavity:
 
 | argf | SixTrackLib             |     SixTrack  |       Description        |
 | -----| ----------------------  | ------------- | -------------------------|
@@ -263,3 +323,10 @@ Beam-Beam Element:
 | 19   |  SigmaNqY |  sigmanq(2,imbb(i)) |  -- |
 | 20  |  SquareOfSigmaNX | sigman2(1,imbb(i)) | -- |
 | 21  |  SquareOfSigmaNY | sigman2(2,imbb(i)) | -- |
+
+Thick4d goto index 20, Thick6d goto index 20:
+
+| argf | SixTrackLib             |     SixTrack  |       Description        |
+| -----| ----------------------  | ------------- | -------------------------|
+| 0    |  TriggerDispContribTransverseCoord1  | idz1   | trigger1 to addition of the dispersion contribution to the transverse coordinates |
+| 1    |  TriggerDispContribTransverseCoord2  | idz2   | trigger2 to addition of the dispersion contribution to the transverse coordinates |
