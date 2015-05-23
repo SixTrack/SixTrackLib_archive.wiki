@@ -30,7 +30,14 @@ Each elem has an associated methods:
 * `elem_mapv(elemi,elemf, elemid, parti, partf, partid, partn)`: same as before, but track multiple particles whose id are `partid+i*ndimf` for `i` in `0..partn-1`.
 
 
-The maps are list here [MapList](wiki/MapList) where the name and the order in `elemi` and `elemf` arrays are specified.
+The maps are organized in groups sharing the same coordinate conventions and are listed here:
+* [[Generic Maps]] Generic maps like: elem loop, parameters expression, counters
+* [[Sixtrack Maps]] Maps implementing SixTrack tracking engine
+* [[Nd Maps]] Abstract 2D, 4D, 6D maps
+
+
+
+listed here [MapList](wiki/MapList) where the name and the order in `elemi` and `elemf` arrays are specified.
 
 ## C coding conventions
 
