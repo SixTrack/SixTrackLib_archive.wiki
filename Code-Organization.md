@@ -1,11 +1,15 @@
 # Introduction
-SixTrackLib contains parametric maps that track particle coordinates. Map parameters are organized in elements. From an element All data is organized in 4 arrays
+SixTrackLib contains parametric maps that track particle coordinates.
+
+##Data structure
+
+Map parameters are organized in elements. From an element All data is organized in 4 arrays
 
 | name | type | Description|
 | ----- |-----| ------
-| `elemi` | int array | Element integer data|
+| `elemi` | integer array | Element integer data|
 | `elemf` | floating point array | Element floating point data|
-| `parti` | int array | Particle integer data|
+| `parti` | integer array | Particle integer data|
 | `partf` | floating point array | Particle floating point data|
 
 Each element is identified by an index `elemid` such that 
@@ -38,6 +42,8 @@ The maps are organized in groups sharing the same coordinate conventions and are
 
 ## C coding conventions
 
+The maps are written in a portable C
+
 Each map is defined in one file. The header starts with
 
     #ifndef FLOAT
@@ -48,6 +54,31 @@ Each map is defined in one file. The header starts with
     #define INT int
     #endif
 
-    int <elemtype>_init(...)
-    int <elemtype>_map(...)
-    int <elemtype>_mapv(...)
+    INT <elemtype>_init(INT elemi[], FLOAT elemf[], INT elemid) {
+    INT <elemtype>_map(INT elemi[], FLOAT elemf[], INT elemid,
+                       INT parti[], FLOAT partf[], INT partid)
+    INT <elemtype>_mapv(INT elemi[], FLOAT elemf[], INT elemid,
+                        INT parti[], FLOAT partf[], INT partid, INT partn)
+
+Element parameters are extracted starting from elemid:
+
+         INT esf=elemi[elemid+1];
+         FLOAT <fparam0>= elemf[esf];
+         FLOAT <fparam1>= elemf[esf+1];
+         ...
+         INT <iparam0>= elemf[elemid+2];
+         INT <iparam1>= elemf[elemid+3];
+         ....
+
+Particle parameters are extracted starting from partid:
+    INT ndf=parti[1];
+    INT ndi=parti[2];
+    INT pnf=parti[3];
+    INT pni=parti[4];
+    FLOAT <fcoord0> = partf[pnf+ndf*partid];
+    FLOAT <fcoord1> = partf[pnf+ndf*partid+1];
+    ...
+    FLOAT <icoord0> = partf[pni+ndi*partid];
+    FLOAT <icoord1> = partf[pni+ndi*partid+1];
+    ...
+
