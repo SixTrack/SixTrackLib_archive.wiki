@@ -35,10 +35,6 @@ The maps are organized in groups sharing the same coordinate conventions and are
 * [[Sixtrack Maps]] Maps implementing SixTrack tracking engine
 * [[Nd Maps]] Abstract 2D, 4D, 6D maps
 
-
-
-listed here [MapList](wiki/MapList) where the name and the order in `elemi` and `elemf` arrays are specified.
-
 ## C coding conventions
 
 Each map is defined in one file. The header starts with
