@@ -16,12 +16,13 @@ Each element is identified by an index `elemid` such that
 
 Similarly a particle is associated with a `partid` such that:
 
-* `partf[partid]` is the first floating point coordinate of the particles
-* `parti[partid]` is the first integer coordinate of the particles
 * `npart=parti[0]` is the total number of particles
-* `ndimf=parti[1]` is the number of floating point coordinates per particle
-* `ndimi=parti[2]` is the number of integer coordinates per particle
-
+* `ndf=parti[1]` is the number of floating point coordinates per particle
+* `ndi=parti[2]` is the number of integer coordinates per particle
+* `stf=parti[3]` is the shift for partf
+* `sti=parti[4]` is the shift for parti 
+* `partf[stf+partid*ndf]` is the first floating point coordinate of the particles
+* `parti[sti+partid*ndi]` is the first integer coordinate of the particles
 
 Each elem has an associated methods:
 
