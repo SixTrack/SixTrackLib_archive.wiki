@@ -36,14 +36,14 @@ The maps are list here [MapList](wiki/MapList) where the name and the order in `
 
 Each map is defined in one file. The header starts with
 
-> #ifndef FLOAT
-> #define FLOAT double
-> #endif
+    #ifndef FLOAT
+    #define FLOAT double
+    #endif
 
-> #ifndef INT
-> #define INT int
-> #endif
+    #ifndef INT
+    #define INT int
+    #endif
 
-int <elemtype>_init(...)
-int <elemtype>_map(...)
-int <elemtype>_mapv(...)
+    int <elemtype>_init(...)
+    int <elemtype>_map(...)
+    int <elemtype>_mapv(...)
