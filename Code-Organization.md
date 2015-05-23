@@ -25,9 +25,25 @@ Similarly a particle is associated with a `partid` such that:
 
 Each elem has an associated methods:
 
-* `elem_init(elemi, elemf, elemid)` : to be called any time the parameters are updated to ensure consistency between derived inter-dependent parameters
-* `elem_map(elemi,elemf, elemid, parti, partf, partid) : maps that track one particle and substitute final coordinate to initial coordinates
-* `elem_mapv(elemi,elemf, elemid, parti, partf, partid, partn) : same as before, but track multiple particles whose id are `partid+i*ndimf` for i in `0..partn-1`.
+* `elem_init(elemi, elemf, elemid)`: to be called any time the parameters are updated to ensure consistency between derived inter-dependent parameters
+* `elem_map(elemi, elemf, elemid, parti, partf, partid)`: maps that track one particle and substitute final coordinate to initial coordinates
+* `elem_mapv(elemi,elemf, elemid, parti, partf, partid, partn)`: same as before, but track multiple particles whose id are `partid+i*ndimf` for `i` in `0..partn-1`.
 
 
-The maps are list here [MapList](wiki/MapList) where the name and the order in `elemi` and `elemf` file are specified.
+The maps are list here [MapList](wiki/MapList) where the name and the order in `elemi` and `elemf` arrays are specified.
+
+## C coding conventions
+
+Each map is defined in one file. The header starts with
+
+> #ifndef FLOAT
+> #define FLOAT double
+> #endif
+
+> #ifndef INT
+> #define INT int
+> #endif
+
+int <elemtype>_init(...)
+int <elemtype>_map(...)
+int <elemtype>_mapv(...)
