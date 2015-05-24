@@ -55,10 +55,14 @@ Each map is defined in one file. The header starts with
     #endif
 
     INT <elemtype>_init(INT elemi[], FLOAT elemf[], INT elemid) {
-    INT <elemtype>_map(INT elemi[], FLOAT elemf[], INT elemid,
-                       INT parti[], FLOAT partf[], INT partid)
-    INT <elemtype>_mapv(INT elemi[], FLOAT elemf[], INT elemid,
+    INT <elemtype>_map(INT elemi[], FLOAT elemf[], INT elemid, INT parti[], FLOAT partf[])
+    INT <elemtype>_map_vec(INT elemi[], FLOAT elemf[], INT elemid,
                         INT parti[], FLOAT partf[], INT partid, INT partn)
+    INT <elemtype>_map_kcuda(INT elemi[], FLOAT elemf[], INT elemid,
+                        INT parti[], FLOAT partf[], INT partid)
+    INT <elemtype>_map_kopencl(INT elemi[], FLOAT elemf[], INT elemid,
+                        INT parti[], FLOAT partf[], INT partid)
+
 
 Element parameters are extracted starting from elemid:
 
@@ -71,6 +75,8 @@ Element parameters are extracted starting from elemid:
          ....
 
 Particle parameters are extracted starting from partid:
+
+
     INT ndf=parti[1];
     INT ndi=parti[2];
     INT pnf=parti[3];
