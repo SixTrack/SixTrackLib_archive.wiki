@@ -21,8 +21,8 @@ Map parameters are organized in elements. From an element All data is organized 
 Each element is identified by an index `elemid` such that 
 
 * `mapid=elemi[elemid]` where `mapid` identify the associated map
-* `mapst=elemi[elemid+1]` and `elemf[mapst]` is the first floating point map parameters
-* `elemi[elemid+2]` if the first integer map parameter if any
+* `mapst=elemi[elemid+1]` and `elemf[mapst+<n>]` is the n-th+1 floating point map parameter if any
+* `elemi[elemid+2+<n>]` if the n-th+1 integer map parameter if any
 
 Similarly a particle is associated with a `partid` such that:
 
@@ -31,13 +31,14 @@ Similarly a particle is associated with a `partid` such that:
 * `ndi=parti[2]` is the number of integer coordinates per particle
 * `stf=parti[3]` is the shift for `partf`
 * `sti=parti[4]` is the shift for `parti`
-* `partf[stf+partid*ndf]` is the first floating point coordinate of the particles
-* `parti[sti+partid*ndi]` is the first integer coordinate of the particles
+* `partf[stf+partid*ndf+<n>]` is the n-th+1 floating point coordinate of the particles
+* `parti[sti+partid*ndi+<n>]` is the n-th+1 integer coordinate of the particles
 
 Each element has the following  associated methods:
 
-* `elem_init(elemi, elemf, elemid)`: to be called any time the parameters are updated to ensure consistency between derived inter-dependent parameters
-* `elem_map(elemi, elemf, elemid, parti, partf, partid, partn)`: maps that track one particle and substitute final coordinate to initial coordinates
+* `<name>_init(elemi, elemf, elemid)`: to be called any time the parameters are updated to ensure consistency between derived inter-dependent parameters
+* `<name>_calc(elemi, elemf, elemid)`:
+* `<name>_map(elemi, elemf, elemid, parti, partf, partid, partn)`: maps that track a set of particles and substitute final coordinate into initial coordinates in `parti`, `partf`.
 
 
 
