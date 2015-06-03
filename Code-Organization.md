@@ -1,6 +1,12 @@
 # Introduction
 SixTrackLib contains parametric maps that track particle coordinates.
 
+The maps are organized in groups sharing the same coordinate conventions and are listed here:
+* [[Generic Maps]] Generic maps like: elem loop, parameters expression, counters
+* [[Sixtrack Maps]] Maps implementing SixTrack tracking engine
+* [[Nd Maps]] Abstract 2D, 4D, 6D maps
+
+
 ##Data structure
 
 Map parameters are organized in elements. From an element All data is organized in 4 arrays
@@ -34,10 +40,6 @@ Each element has the following  associated methods:
 * `elem_map(elemi, elemf, elemid, parti, partf, partid, partn)`: maps that track one particle and substitute final coordinate to initial coordinates
 
 
-The maps are organized in groups sharing the same coordinate conventions and are listed here:
-* [[Generic Maps]] Generic maps like: elem loop, parameters expression, counters
-* [[Sixtrack Maps]] Maps implementing SixTrack tracking engine
-* [[Nd Maps]] Abstract 2D, 4D, 6D maps
 
 See [[C coding conventions]] for further details.
 
