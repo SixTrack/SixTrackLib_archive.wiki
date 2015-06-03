@@ -26,7 +26,7 @@
 | 7   | y[0]   | _y_ of particle 0 [m] |
 | 8   | py[0]  | _py_ of particle 0 [m] |
 | 9   | ct[0]  | _t_ particle 0 [m] |
-| 10  | delta[0] | _DeltaP/P0_ particle 0 [] |
+| 10  | dp[0] | _DeltaP/P0_ particle 0 [] |
 | 11  | pt[0]   | _Energy/P0_ particle 0 [] |
 | 12  | s[0]  | _s_ particle 0 [m] |
 | 13  | m[0]  | rest mass divided by `m0` of particle 0 |
