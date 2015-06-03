@@ -10,7 +10,7 @@
 | 3   | `psf=5` | shift first particle in partf |
 | 4   | `psi=5` | shift first particle in parti|
 | ----- |-----| ------ |
-| 5   | pid[0]| charge of particle 0|
+| 5   | pid[0]| ID of particle 0|
 | ----- |-----| ------ |
 
 | `partf` | name  | Description |
