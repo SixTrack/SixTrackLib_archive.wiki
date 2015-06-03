@@ -21,15 +21,15 @@
 | 3   | m0     | Reference rest mass | 
 | 4   | E0     | Reference energy |
 | --- | ----   | ---- |
-| 5   | x[0]   | `x` of particle 0 [m] |
-| 6   | px[0]  | px of particle 0 [m] |
-| 7   | y[0]   | y of particle 0 [m] |
-| 8   | py[0]  | py of particle 0 [m] |
-| 9   | ct[0]  | y particle 0 [m] |
-| 10  | delta[0] | DeltaP/P0 particle 0 [] |
-| 11  | pt[0]   | Energy/P0 particle 0 [] |
-| 12  | s[0]  | s particle 0 [m] |
-| 13  | m[0]  | rest mass /m0 |
+| 5   | x[0]   | _x_ of particle 0 [m] |
+| 6   | px[0]  | _px_ of particle 0 [m] |
+| 7   | y[0]   | _y_ of particle 0 [m] |
+| 8   | py[0]  | _py_ of particle 0 [m] |
+| 9   | ct[0]  | _y_ particle 0 [m] |
+| 10  | delta[0] | _DeltaP/P0_ particle 0 [] |
+| 11  | pt[0]   | _Energy/P0_ particle 0 [] |
+| 12  | s[0]  | _s_ particle 0 [m] |
+| 13  | m[0]  | rest mass divided by `m0` of particle 0 |
 | 14  | q[0]  | charge state particle 0|
 | --- | ----   | ---- |
 | ...  | ... | ...|
