@@ -1,6 +1,6 @@
 #N dimensional generic maps
 
-The maps act in a nD face space
+The maps act in a nD phace space.
 
 ### `rot2d`: compute a 2D rotation
 
@@ -20,9 +20,13 @@ The maps compute a 2D rotation in the plane specified by the coordinate index:
 ### `kick2d`: give a kick in 2D
 
      p[j]= k p[i] ^ o 
+
 | Attribute| Type  | Size | Unit | Description |
 | ----     | ----  | ---  | ---  | -----       | 
 | ij   | int   | 2    | []  | index of the affected coordinates|
-| o    | int   |      | []  | Rotation angle in radians|
-| k    | float | 1    | []  | cos(angle)|
+| o    | int   |      | []  | Order of the kick|
+| k    | float | 1    | []  | Constant of the kick|
+
+
+
 
