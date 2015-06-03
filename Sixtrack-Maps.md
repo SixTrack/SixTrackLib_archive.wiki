@@ -29,7 +29,7 @@
 | 10  | dp[0] | _DeltaP/P0_ particle 0 [] |
 | 11  | pt[0]   | _Energy/P0_ particle 0 [] |
 | 12  | s[0]  | _s_ particle 0 [m] |
-| 13  | m[0]  | rest mass divided by `m0` of particle 0 |
+| 13  | m[0]  | `m/m0` of particle 0 |
 | 14  | q[0]  | charge state particle 0|
 | --- | ----   | ---- |
 | ...  | ... | ...|
