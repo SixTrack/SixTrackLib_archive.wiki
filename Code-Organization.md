@@ -39,6 +39,8 @@ The maps are organized in groups sharing the same coordinate conventions and are
 * [[Sixtrack Maps]] Maps implementing SixTrack tracking engine
 * [[Nd Maps]] Abstract 2D, 4D, 6D maps
 
+See [[C coding conventions]] for further details.
+
 ## C coding conventions
 
 The maps are written in a portable C
