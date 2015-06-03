@@ -20,7 +20,7 @@ Each element is identified by an index `elemid` such that
 
 Similarly a particle is associated with a `partid` such that:
 
-* `npart=parti[0]` is the total number of particles
+* `partn=parti[0]` is the total number of particles
 * `ndf=parti[1]` is the number of floating point coordinates per particle
 * `ndi=parti[2]` is the number of integer coordinates per particle
 * `stf=parti[3]` is the shift for `partf`
@@ -31,8 +31,7 @@ Similarly a particle is associated with a `partid` such that:
 Each element has the following  associated methods:
 
 * `elem_init(elemi, elemf, elemid)`: to be called any time the parameters are updated to ensure consistency between derived inter-dependent parameters
-* `elem_map(elemi, elemf, elemid, parti, partf, partid)`: maps that track one particle and substitute final coordinate to initial coordinates
-* `elem_mapv(elemi,elemf, elemid, parti, partf, partid, partn)`: same as before, but track multiple particles whose id are `partid+i*ndimf` for `i` in `0..partn-1`.
+* `elem_map(elemi, elemf, elemid, parti, partf, partid, partn)`: maps that track one particle and substitute final coordinate to initial coordinates
 
 
 The maps are organized in groups sharing the same coordinate conventions and are listed here:
