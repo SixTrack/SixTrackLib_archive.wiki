@@ -19,7 +19,7 @@ The maps compute a 2D rotation in the plane specified by the coordinate index:
 
 ### `kick2d`: give a kick in 2D
 
-     p[j]= k p[i] ^ o 
+     p[j]+= k p[i] ^ o 
 
 | Attribute| Type  | Size | Unit | Description |
 | ----     | ----  | ---  | ---  | -----       | 
