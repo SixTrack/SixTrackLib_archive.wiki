@@ -11,7 +11,7 @@
 | Attr    | Type   | Size    | Desc | 
 | --- | --- | --- | ---|
 | `count_max` | `int`  |  1  | Number of counts before returning -1 and reset the counter| 
-| `count` | `int`  | `nelem` | Count |
+| `count` | `int`  | 1 | Count |
 
 
 ### Monitor
