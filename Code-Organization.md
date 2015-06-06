@@ -21,7 +21,7 @@ Map parameters are organized in elements. From an element All data is organized 
 Each element is identified by an index `elemid` such that 
 
 * `mapid=elemi[elemid]` where `mapid` identify the associated map
-* `mapst=elemi[elemid+1]` and `elemf[mapst+<n>]` is the n-th+1 floating point map parameter if any
+* `mapst=elemi[elemid+1]` and `elemf[mapst+<n>]` is the (n+1)-th floating point map parameter if any
 * `elemi[elemid+2+<n>]` if the n-th+1 integer map parameter if any
 
 Similarly a particle is associated with a `partid` such that:
@@ -36,8 +36,7 @@ Similarly a particle is associated with a `partid` such that:
 
 Each element has the following  associated methods:
 
-* `<name>_init(elemi, elemf, elemid)`: to be called any time the parameters are updated to ensure consistency between derived inter-dependent parameters
-* `<name>_calc(elemi, elemf, elemid)`:
+* `<name>_init(elemi, elemf, elemid)`: to be called any time the parameters are updated to ensure consistency between derived inter-dependent parameters.
 * `<name>_map(elemi, elemf, elemid, parti, partf, partid, partn)`: maps that track a set of particles and substitute final coordinate into initial coordinates in `parti`, `partf`.
 
 
