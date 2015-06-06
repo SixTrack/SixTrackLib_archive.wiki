@@ -5,7 +5,7 @@
 | Attr    | Type   | Size    | Desc | 
 | --- | --- | --- | ---|
 | `nelem` | `int`  |  1      | Number of element to loop| 
-| `elems` | `int`  | `2*nelem` | List of pair of id, mapid  to track |
+| `elems` | `int`  | `2*nelem` | List of pair of (id, mapid)  to track |
 
 ### Counter
 | Attr    | Type   | Size    | Desc | 
