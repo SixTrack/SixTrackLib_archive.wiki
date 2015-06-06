@@ -7,7 +7,7 @@ The maps are organized in groups sharing the same coordinate conventions and are
 * [[Nd Maps]] Abstract 2D, 4D, 6D maps
 
 
-##Data structure
+##Input Data Structure
 
 Map parameters are organized in elements. From an element All data is organized in 4 arrays
 
