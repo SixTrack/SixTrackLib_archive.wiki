@@ -31,8 +31,8 @@ Similarly a particle is associated with a `partid` such that:
 * `ndi=parti[2]` is the number of integer coordinates per particle
 * `stf=parti[3]` is the shift for `partf`
 * `sti=parti[4]` is the shift for `parti`
-* `partf[stf+partid*ndf+<n>]` is the n-th+1 floating point coordinate of the particles
-* `parti[sti+partid*ndi+<n>]` is the n-th+1 integer coordinate of the particles
+* `partf[stf+partid*ndf+<n>]` is the (n+1)-th floating point coordinate of the particles
+* `parti[sti+partid*ndi+<n>]` is the (n+1)-th integer coordinate of the particles
 
 Each element has the following  associated methods:
 
