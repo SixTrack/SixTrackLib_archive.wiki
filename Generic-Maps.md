@@ -21,8 +21,9 @@
 | `skip` | `int`  |  `1`  | Number of passage to skip|
 | `ndf` | `int`  |  `1`  | Size of float coord vector|
 | `ndi` | `int`  |  `1`  | Size of integer coord vector|
+| `last`  | `int`  |  1  | Last record index|
+| `count`  | `int`  |  1  | Count index|
 | `index` | `int`  |  `nrec`  | Passage counts|
-| `last`  | `int`  |  `nrec`  | Last record index|
 | `datai` | `int`  |  `nrec*ndi`  | Data   |
 | `dataf` | `float`  |  `nrec*ndf` | Data  |
 
