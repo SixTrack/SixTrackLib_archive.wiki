@@ -4,14 +4,14 @@
 
 | Attr    | Type   | Size    | Desc | 
 | --- | --- | --- | ---|
-| `nelem` | `int`  |  1      | Number of element to loop| 
+| `nelem` | `int`  |  `1`      | Number of element to loop| 
 | `elems` | `int`  | `2*nelem` | List of pair of (id, mapid)  to track |
 
 ### Counter
 | Attr    | Type   | Size    | Desc | 
 | --- | --- | --- | ---|
-| `count_max` | `int`  |  1  | Number of counts before returning -1 and reset the counter| 
-| `count` | `int`  | 1 | Count |
+| `count_max` | `int`  |  `1`  | Number of counts before returning -1 and reset the counter| 
+| `count` | `int`  | `1` | Count |
 
 
 ### Monitor
