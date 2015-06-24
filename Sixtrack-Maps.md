@@ -25,12 +25,11 @@
 | 6   | px[0]  | _px_ of particle 0 [m] |
 | 7   | y[0]   | _y_ of particle 0 [m] |
 | 8   | py[0]  | _py_ of particle 0 [m] |
-| 9   | ct[0]  | _t_ particle 0 [m] |
-| 10  | dp[0] | _DeltaP/P0_ particle 0 [] |
-| 11  | pt[0]   | _Energy/P0_ particle 0 [] |
-| 12  | s[0]  | _s_ particle 0 [m] |
-| 13  | m[0]  | `m/m0` of particle 0 |
-| 14  | q[0]  | charge state particle 0|
+| 9   | ds[0]  | _Delta s_ of particle 0 [m] |
+| 10  | ps[0]   | _Delta Energy/(P0_ particle beta0) 0 [] |
+| 11  | s[0]  | _s_ particle 0 [m] |
+| 12  | m[0]  | `m/m0` of particle 0 |
+| 13  | q[0]  | charge state particle 0|
 | --- | ----   | ---- |
 | ...  | ... | ...|
 
