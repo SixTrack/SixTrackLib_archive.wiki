@@ -7,8 +7,8 @@
 | 0   | `partn` | total number of particles in the `parti` and `partf`|
 | 1   | `ndf=10` | number of floating point coordinates|
 | 2   | `ndi=1` | number of integer coordinates |
-| 3   | `psf=5` | shift first particle in partf |
-| 4   | `psi=5` | shift first particle in parti|
+| 3   | `stf=5` | shift first particle in partf |
+| 4   | `sti=5` | shift first particle in parti|
 | ----- |-----| ------ |
 | 5   | pid[0]| ID of particle 0|
 | ----- |-----| ------ |
