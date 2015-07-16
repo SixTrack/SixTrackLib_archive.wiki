@@ -17,7 +17,7 @@ Each map file defines a set of functions.
 Calculation for tracking a particle:
 
     INT <elemtype>_calc(<specific arguments>, <reference to result array>) 
-      <calculate map for one particle based on specific arguments on the results array>
+      <calculate map and save results>
 
 Update element attributes:
 
@@ -59,7 +59,6 @@ Element parameters are extracted starting from `elemid`:
          ...
 
 Particle parameters are extracted starting from `partid`:
-
 
     INT ndf=parti[1];
     INT ndi=parti[2];
