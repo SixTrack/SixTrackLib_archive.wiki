@@ -1,8 +1,6 @@
 # C coding conventions
 
-The maps are written in a portable C
-
-Each map is defined in one file. The header starts with
+The maps are written in a portable C. The data types of integers and real number are specified through macro to allow flexibility:
 
     #ifndef FLOAT
     #define FLOAT double
@@ -12,6 +10,7 @@ Each map is defined in one file. The header starts with
     #define INT int
     #endif
 
+## Elements
 
 Element parameters are extracted starting from `elemid`:
 
@@ -23,6 +22,8 @@ Element parameters are extracted starting from `elemid`:
          FLOAT <first float parameter>= elemf[esf+0];
          FLOAT <second float parameter>= elemf[esf+1];
          ...
+
+## Particles
 
 Particle parameters are extracted starting from `partid`:
 
@@ -52,7 +53,9 @@ Particle coordinates are at the end of the array
     FLOAT <icoord1> = parti[ioff+1];
     ...
 
-Each map file defines a set of functions.
+## Maps
+
+Each map is defined in a `.c` file that defines a set of functions.
 
 Calculation for tracking a particle:
 
