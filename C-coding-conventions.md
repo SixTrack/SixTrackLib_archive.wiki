@@ -12,12 +12,36 @@ Each map is defined in one file. The header starts with
     #define INT int
     #endif
 
-    INT <elemtype>_init(INT elemi[], FLOAT elemf[], INT elemid)
-    INT <elemtype>_calc(<specific to the element>) 
+Each map file defines a set of functions.
+
+
+Calculation for tracking a particle:
+    INT <elemtype>_calc(<specific arguments>, <reference to result array>) 
+      <calculate map for one particle based on specific arguments on the results array>
+
+Update element attributes:
+    INT <elemtype>_update(INT elemi[], FLOAT elemf[], INT elemid)
+      <update dependent attritubes upon changes>
+
+Track a single particle in the particle arrays:
+    INT <elemtype>_single(INT elemi[], FLOAT elemf[], INT elemid,
+                        INT parti[], FLOAT partf[], INT partid)
+      <extract parameters for tracking from element attributes>
+      <elemtype>_calc(<specific arguments>, <reference to result array>);
+
+Track a set of particles in particle arrays
     INT <elemtype>_map(INT elemi[], FLOAT elemf[], INT elemid,
                         INT parti[], FLOAT partf[], INT partid, INT partn)
-    INT <elemtype>_map_kcuda(<to be defined>)
-    INT <elemtype>_map_kopencl(<to be defined>)
+      <extract parameters for tracking from element attributes>
+      <loop from partid to partid+partn>
+         <INT <elemtype>_calc(<specific arguments>, <reference to result array>)>
+
+Track a particle in a context of cuda kernel
+    INT <elemtype>_map_kernel(INT elemi[], FLOAT elemf[], INT elemid, INT parti[], FLOAT partf[])
+      <get partid from process>
+      <extract parameters for tracking from element attributes>
+      <elemtype>_calc(<specific arguments>, <reference to result array>);
+
 
 Element parameters are extracted starting from `elemid`:
 
