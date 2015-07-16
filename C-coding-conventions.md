@@ -17,24 +17,39 @@ Element parameters are extracted starting from `elemid`:
 
          INT etyple=elemi[elemid];
          INT esf=elemi[elemid+1];
-         INT <iparam0>= elemf[elemid+2];
-         INT <iparam1>= elemf[elemid+3];
+         INT <first int parameter>= elemf[elemid+2];
+         INT <second int parameter>= elemf[elemid+3];
          ....
-         FLOAT <fparam0>= elemf[esf+0];
-         FLOAT <fparam1>= elemf[esf+1];
+         FLOAT <first float parameter>= elemf[esf+0];
+         FLOAT <second float parameter>= elemf[esf+1];
          ...
 
 Particle parameters are extracted starting from `partid`:
 
-    INT ndf=parti[1];
-    INT ndi=parti[2];
-    INT pnf=parti[3];
-    INT pni=parti[4];
-    FLOAT <fcoord0> = partf[pnf+ndf*partid+0];
-    FLOAT <fcoord1> = partf[pnf+ndf*partid+1];
+    INT npart=parti[0]; //number of particles
+    INT ndf=parti[1];   //float coordinate dimension
+    INT ndi=parti[2];   //int coordinate dimension
+    INT stf=parti[3];   //offset for float coordinates
+    INT sti=parti[4];   //offset for int coordinates
+
+Particle constants are at the beginning of the array:
+
+    FLOAT <first float constant> = partf[0];
     ...
-    FLOAT <icoord0> = parti[pni+ndi*partid+0];
-    FLOAT <icoord1> = parti[pni+ndi*partid+1];
+    FLOAT <last float constant> = partf[stf-1];
+    INT <first int constant> = parti[4+0];
+    ...
+    INT <last int constant> = parti[stf-1];
+
+Particle coordinates are at the end of the array
+
+    INT foff=stf+ndf*partid; //flaot offset particle `partid`
+    INT ioff=sti+ndi*partid; //int offset particle `partid`
+    FLOAT <first coordinate particle partid >  = partf[foff+0];
+    FLOAT <second coordinate parcticle partid> = partf[foff+1];
+    ...
+    FLOAT <icoord0> = parti[ioff+0];
+    FLOAT <icoord1> = parti[ioff+1];
     ...
 
 Each map file defines a set of functions.
