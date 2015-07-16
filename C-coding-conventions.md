@@ -59,25 +59,25 @@ Each map is defined in a `.c` file that defines a set of functions.
 
 Calculation for tracking a particle:
 
-    INT <elemtype>_calc(<specific arguments>, FLOAT coordf[], FLOAT coordi[]) 
-      <calculate map and save results in coordf, coordi>
+    INT <elemtype>_track(<arguments>, FLOAT coordf[], FLOAT coordi[]) 
+      <map and save results in coordf, coordi>
 
-Track a single particle in the particle arrays:
+Track a single particle:
 
     INT <elemtype>_single(INT elemi[], FLOAT elemf[], INT elemid,
                           INT parti[], FLOAT partf[], INT partid)
-      <extract parameters for tracking from element attributes>
+      <extract argumemts for elem and part>
       <extract `coordf`,`coordi` from `partid`>
-      <elemtype>_calc(<specific arguments>, &coordf, &coordi);
+      <elemtype>_track(<arguments>, &coordf, &coordi);
 
 Track a set of particles in particle arrays:
 
     INT <elemtype>_map(INT elemi[], FLOAT elemf[], INT elemid,
                        INT parti[], FLOAT partf[], INT partid, INT partn)
-      <extract parameters for tracking>
+      <extract argumemts for elem and part>
       <loop `partid` to `partid+partn`>
          <extract `coordf`,`coordi` from `partid`>
-         <INT <elemtype>_calc(<specific arguments>, &coordf, &coordi)>
+         <INT <elemtype>_track(<specific arguments>, &coordf, &coordi)>
 
 Track a particle in a context of GPU kernel:
 
@@ -90,3 +90,10 @@ Update element attributes:
 
     INT <elemtype>_update(INT elemi[], FLOAT elemf[], INT elemid)
       <update dependent attritubes upon changes>
+
+Init element attributes:
+
+    INT <elemtype>_init(INT elemi[], FLOAT elemf[], INT elemid)
+      <update dependent attritubes upon changes>
+
+
