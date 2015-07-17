@@ -55,7 +55,7 @@ Particle coordinates are at the end of the array
 
 ## Maps
 
-Each map is defined in a `.c` file that defines a set of functions.
+Each map is defined in a `.c` file that defines a set of functions. There two class of elements: single particle elements and global elements.
 
 Calculation for tracking a particle:
 
@@ -96,4 +96,18 @@ Init element attributes:
     INT <elemtype>_init(INT elemi[], FLOAT elemf[], INT elemid)
       <update dependent attritubes upon changes>
 
+## Loops
 
+Loops are coded as a particular element which stores a list of element to track.
+
+For efficiency alternative strategies can be applied.
+
+1. for each element choose and call <elem>_map that loops over the particle.
+2. for each element 
+   1. if global call <elem_map>
+   2. if local for [1] each particle
+       1. load particle and constants locally 
+       2. loop until local elements 
+       3. store particle in global array
+
+The strategy 2. is compatible with GPU computation where loop [1] is replace by kernel invocation
