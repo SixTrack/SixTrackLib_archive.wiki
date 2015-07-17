@@ -106,8 +106,8 @@ For efficiency alternative strategies can be applied.
 2. for each element 
    1. if global call <elem_map>
    2. if local for [1] each particle
-       1. load particle and constants locally 
-       2. loop until local elements 
+       1. load particle constants and coordinate locally 
+       2. loop until local elements using <elem>_single
        3. store particle in global array
 
-The strategy 2. is compatible with GPU computation where loop [1] is replace by kernel invocation
+The strategy 2. is compatible with GPU computation where loop 2.ii. is replace by a GPU kernel.
