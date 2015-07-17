@@ -2,39 +2,38 @@
 
 ## Coordinate definitions
 
-| `parti` | name  | Description |
-| ----- |-----| ------ |
-| 0   | `partn` | total number of particles in the `parti` and `partf`|
-| 1   | `ndf=10` | number of floating point coordinates|
-| 2   | `ndi=1` | number of integer coordinates |
-| 3   | `stf=5` | shift first particle in partf |
-| 4   | `sti=5` | shift first particle in parti|
-| ----- |-----| ------ |
-| 5   | pid[0]| ID of particle 0|
-| ----- |-----| ------ |
+The particle set constants are:
 
 | `partf` | name  | Description |
 | ----- |-----| ------ |
 | 0   | p0 | Reference momentum [eV/c] |
 | 1   | beta0  | Reference relativistic beta|
 | 2   | gamma0 | Reference relativistic gamma |
-| 3   | m0     | Reference rest mass | 
-| 4   | E0     | Reference energy |
-| --- | ----   | ---- |
-| 5   | x[0]   | _x_ of particle 0 [m] |
-| 6   | px[0]  | _px_ of particle 0 [m] |
-| 7   | y[0]   | _y_ of particle 0 [m] |
-| 8   | py[0]  | _py_ of particle 0 [m] |
-| 9   | ds[0]  | _Delta s_ of particle 0 [m] |
-| 10  | ps[0]   | _Delta Energy/(P0_ particle beta0) 0 [] |
-| 11  | s[0]  | _s_ particle 0 [m] |
-| 12  | m[0]  | `m/m0` of particle 0 |
-| 13  | q[0]  | charge state particle 0|
-| --- | ----   | ---- |
-| ...  | ... | ...|
+| 3   | m0     | Reference rest mass [eV/c^2] | 
+| 4   | E0     | Reference energy [eV] |
+| 5   | q0     | Reference charge [e] |
 
+The particle floating point coordinates are 
 
+| `partf` | name  | Description |
+| ----- |-----| ------ |
+| 0  | x   | _x_ of particle 0 [m] |
+| 1  | px  | _px_ of particle 0 [m] |
+| 2  | y   | _y_ of particle 0 [m] |
+| 3  | py  | _py_ of particle 0 [m] |
+| 4  | dt  | _Delta t_ of particle 0 [m] |
+| 5  | pt  | _Delta Energy/(P0_ particle C) 0 [] |
+| 6  | s   | _s_ particle 0 [m] |
+| 7  | chi | `q0/q m/m0` of particle 0 |
+| 8  | q   | charge state particle 0|
 
+The particle integer coordinates are:
+
+| `parti` | name  | Description |
+| ----- |-----| ------ |
+| 5   | pid[0]    | ID of particle 0|
+| 6   | tlost[0]  | Turn lost |
+| 7   | parent[0] | parent particle |
 
 
 ## Maps
