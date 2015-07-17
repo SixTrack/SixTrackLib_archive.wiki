@@ -14,13 +14,13 @@ The maps are written in a portable C. The data types of integers and real number
 
 Element parameters are extracted starting from `elemid`:
 
-         INT etyple=elemi[elemid];
-         INT esf=elemi[elemid+1];
+         INT etype=elemi[elemid];
+         INT fattr=elemi[elemid+1];
          INT <first int parameter>= elemf[elemid+2];
          INT <second int parameter>= elemf[elemid+3];
          ....
-         FLOAT <first float parameter>= elemf[esf+0];
-         FLOAT <second float parameter>= elemf[esf+1];
+         FLOAT <first float parameter>= elemf[fattr+0];
+         FLOAT <second float parameter>= elemf[fattr+1];
          ...
 
 ## Particles
