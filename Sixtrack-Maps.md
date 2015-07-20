@@ -49,7 +49,7 @@ The particle integer coordinates are  `parti[sti + partid * ndi + idx]`:
 | ----- |-----| ------ |
 | 0   | pid    | Particle ID|
 | 1   | tlost  | Turn lost |
-| 2   | parent] | Parent particle |
+| 2   | parent | Parent particle |
 
 
 ## Maps
