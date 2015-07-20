@@ -14,7 +14,7 @@ The particle floating point constants are:
 | 5   | q0     | Reference charge [e] |
 
 The particle floating point coordinates are (indicated is the offset such that
-`stf+ idx + partid * ndf` is the coordinate `idx` of particle `partid`):
+`partf[stf+ idx + partid * ndf]` is the coordinate `idx` of particle `partid`):
 
 | `idx` | name  | Description |
 | ----- |-----| ------ |
@@ -29,9 +29,9 @@ The particle floating point coordinates are (indicated is the offset such that
 | 8  | q   | charge state |
 
 The particle integer coordinates are ((indicated is the offset such that
-`sti+ idx + partid * ndi` is the coordinate `idx` of particle `partid`):
+`parti[sti+ idx + partid * ndi]` is the coordinate `idx` of particle `partid`):
 
-| `parti` | name  | Description |
+| `idx` | name  | Description |
 | ----- |-----| ------ |
 | 0   | pid[0]    | ID of particle 0|
 | 1   | tlost[0]  | Turn lost |
