@@ -25,7 +25,7 @@ The particle floating point coordinates are (indicated is the offset such that
 | 4  | dt  | _Delta t_  [m] |
 | 5  | pt  | _Delta Energy/(P0_ particle C) 0 [] |
 | 6  | s   | _s_  [m] |
-| 7  | chi | `q0/q m/m0`  |
+| 7  | chi | `(q0/q)*(m/m0)`  |
 | 8  | q   | charge state |
 
 The particle integer coordinates are ((indicated is the offset such that
