@@ -14,7 +14,7 @@ The particle floating point constants are:
 | 5   | q0     | Reference charge [e] |
 
 The particle floating point coordinates are (indicated is the offset such that
-`stf+ idx + partid ndf` is the coordinate `idx` of particle `partid`
+`stf+ idx + partid * ndf` is the coordinate `idx` of particle `partid`
 
 | `idx` | name  | Description |
 | ----- |-----| ------ |
