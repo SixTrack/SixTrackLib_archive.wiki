@@ -31,3 +31,12 @@
  
 
 ### Expression
+| Attr    | Type   | Size    | Desc | 
+| --- | --- | --- | ---|
+| `ncode` | `int`  |  `1`  | Length of the code|
+| `code` | `int`  |  `ncode`  | bytecode|
+| `ntarget` | `int`  |  `1`  | Number of targets|
+| `targets` | `int`  |  `ntargets`  | index of `elemf` or `elem` that needs to be modified on update|
+| `consti`  | `int`  |  `*`  | Integer constant array used by the code|
+| `constf`  | `int`  |  `*`  | Float constant array used by the code |
+
