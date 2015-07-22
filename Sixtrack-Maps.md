@@ -36,11 +36,12 @@ The particle floating point coordinates are in partf[stf + partid * ndf + idx].
 | 1  | px  | _px_  [m] |
 | 2  | y   | _y_  [m] |
 | 3  | py  | _py_  [m] |
-| 4  | dt  | _Delta t_  [m] |
-| 5  | pt  | _Delta Energy/(P0_ particle C) 0 [] |
-| 6  | s   | _s_  [m] |
-| 7  | chi | `(q0/q)*(m/m0)`  |
-| 8  | q   | charge state |
+| 4  | tau  | s/beta0 - ct  [m] |
+| 5  | pt  | _(E- E0)/(P0 c)_ [] |
+| 6  | delta  | _(P-P0)/P0_  [] |
+| 7  | s   | _s_  [m] |
+| 8  | chi | `(q0/q)*(m/m0)`  |
+| 9  | q   | charge state |
 
 The particle integer coordinates are  `parti[sti + partid * ndi + idx]`:
 
