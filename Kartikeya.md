@@ -304,7 +304,7 @@ Beam-Beam Element:
 | 0    |  HorBeamBeamSeparation  | ed(ix)   | Horizontal Beam-Beam Separation   |
 | 1    | VerBeamBeamSeparation  | ek(ix)   | Vertical  Beam-Beam Separation   |
 | 2    |  PhysicalLengthOfBlock  |   strack(i)   |   BLOC : physical length [m] |
-| 3   |  SwitchToLinearCoupling |  ibcc | Switch to turn on linear coupling (0: off, 1: on) |
+| 3   |  SwitchToLinearCoupling |  ibbc | Switch to turn on linear coupling (0: off, 1: on) |
 | 4    |  ClosedOrbitBeamX | clobeam(1,imbb(i)) | Closed Orbit X coordinate    |  
 | 5    |  ClosedOrbitBeamY | clobeam(2,imbb(i)) | Closed Orbit Y coordinate    | 
 | 6    |  ClosedOrbitBeamSigma | clobeam(3,imbb(i)) | Closed Orbit Sigma coordinate    | 
